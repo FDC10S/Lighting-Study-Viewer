@@ -23,8 +23,10 @@
   .tw-hact { flex: 1 1 100% !important; order: 3; gap: 8px !important; }
   .tw-hact > * { flex: 1 1 150px; justify-content: center; text-align: center; box-sizing: border-box; font-size: 14px !important; padding: 12px 10px !important; white-space: nowrap; }
   .tw-main { flex: none !important; padding: 16px 16px 28px !important; gap: 14px !important; }
-  .tw-titlerow { gap: 12px !important; }
-  .tw-titlerow h1 { font-size: 24px !important; }
+  .tw-titlerow { gap: 12px !important; flex-wrap: wrap !important; }
+  .tw-ttl { flex: 1 1 100% !important; }
+  .tw-toolbar { flex-wrap: wrap; }
+  .tw-titlerow h1 { font-size: 24px !important; line-height: 1.1 !important; height: auto !important; }
   .tw-toolbar { display: grid !important; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px !important; width: 100%; align-items: center; }
   .tw-toolbar > span { margin: 0 !important; font-size: 11px !important; }
   .tw-toolbar > div > button { flex: 1 1 0; justify-content: center; padding: 9px 6px !important; white-space: nowrap; }
@@ -88,12 +90,12 @@
   </header>
 
   <main class="tw-main" style="flex:1 0 0;width:100%;box-sizing:border-box;max-width:1152px;margin:0 auto;padding:12px 48px 16px;display:flex;flex-direction:column;gap:14px">
-    <div class="tw-titlerow" style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap">
-      <div style="display:flex;flex-direction:column;gap:6px">
-        <h1 style="margin:0;font-family:var(--font-display);font-weight:800;font-size:28px;line-height:1;text-transform:uppercase">{{ court.name }}</h1>
-        <span style="font-size:14px;color:#8a96a0">{{ court.product }}</span>
+    <div class="tw-titlerow" style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:nowrap">
+      <div class="tw-ttl" style="flex:1 1 0;min-width:0;container-type:inline-size;display:flex;flex-direction:column;gap:6px">
+        <h1 style="margin:0;font-family:var(--font-display);font-weight:800;font-size:{{ titleSize }};line-height:28px;height:28px;text-transform:uppercase;white-space:nowrap">{{ court.name }}</h1>
+        <span style="font-size:14px;color:#8a96a0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ court.product }}</span>
       </div>
-      <div class="tw-toolbar" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+      <div class="tw-toolbar" style="flex:none;display:flex;align-items:center;gap:14px;flex-wrap:nowrap">
       <span style="font-family:var(--font-fine);letter-spacing:.14em;font-size:12px;color:#7d8993;margin-right:-6px">VIEW</span>
       <div style="display:flex;gap:4px;padding:4px;background:#11161a;border:1px solid #232a30;border-radius:10px">
         <button onClick="{{ setRender }}" style="display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:7px;cursor:pointer;font:700 13px var(--font-body);background:{{ renderBtnBg }};color:{{ renderBtnFg }};box-shadow:{{ renderBtnRing }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>3D Rendering</button>
@@ -813,6 +815,8 @@ class Component extends DCLogic {
     const [rb, rf] = on(mode === 'render'), [hb, hf] = on(mode === 'heat');
     return {
       court: c, loading, isHeat: mode === 'heat',
+      // the court title shrinks to fit beside the View / Angle buttons, so the buttons never move when the court changes
+      titleSize: `min(28px, calc(100cqi / ${(c.name.length * 0.52).toFixed(2)}))`,
       renderBtnBg: rb, renderBtnFg: rf, heatBtnBg: hb, heatBtnFg: hf,
       aerialBtnBg: on(this.state.cam === 'aerial')[0], aerialBtnFg: on(this.state.cam === 'aerial')[1],
       topBtnBg: on(this.state.cam === 'top')[0], topBtnFg: on(this.state.cam === 'top')[1],
