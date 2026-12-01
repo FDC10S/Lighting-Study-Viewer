@@ -1,0 +1,61 @@
+/* Fast-Dry Courts — Typography tokens
+ * Roles (from FDC Brand Fonts.psd):
+ *   Titles          → Helvetica Neue Condensed Black, UPPERCASE   → --font-display (800)
+ *   Section titles  → Helvetica Neue Condensed Black, Title Case  → --font-display (800)
+ *   Body            → Helvetica Neue Condensed Bold               → --font-body (600)
+ *   Fine print      → Bebas Neue                                  → --font-fine
+ * Titles / section titles use Helvetica Neue Condensed (Black 800 / Bold 700).
+ * Body uses Helvetica Neue (regular). Fine print / labels use Bebas Neue.
+ * All self-hosted from the client-supplied HelveticaNeue.ttc (condensed cuts extracted).
+ */
+:root {
+  --font-display: "Helvetica Neue Condensed", "Helvetica Neue", Arial, sans-serif;
+  --font-body:    "Helvetica Neue", Arial, Helvetica, sans-serif;
+  --font-fine:    "Bebas Neue", "Helvetica Neue", Arial, sans-serif;
+
+  /* Weights — body defaults to bold per brand direction */
+  --fw-body: 700; /* @kind font */
+  --fw-medium: 700; /* @kind font */
+  --fw-bold: 700; /* @kind font */
+  --fw-black: 800; /* @kind font */
+
+  /* Type scale (px) */
+  --text-display: 76px;  /* hero titles */
+  --text-h1: 54px;
+  --text-h2: 40px;
+  --text-h3: 28px;
+  --text-h4: 21px;
+  --text-lg: 19px;
+  --text-base: 17px;
+  --text-sm: 15px;
+  --text-xs: 13px;
+  --text-fine: 15px;     /* Bebas fine print — reads small even at larger px */
+
+  /* Line heights */
+  --lh-tight: 0.98; /* @kind other */
+  --lh-snug: 1.08; /* @kind other */
+  --lh-heading: 1.14; /* @kind other */
+  --lh-body: 1.5; /* @kind other */
+  --lh-relaxed: 1.62; /* @kind other */
+
+  /* Tracking */
+  --ls-display: -0.01em;
+  --ls-title: 0.005em;
+  --ls-caps: 0.06em;     /* uppercase titles */
+  --ls-fine: 0.14em;     /* Bebas fine print / eyebrows */
+  --ls-body: 0.005em;
+
+  /* Role bundles */
+  --role-eyebrow: var(--fw-body) var(--text-xs)/1.2 var(--font-fine); /* @kind font */
+}
+
+/* Base element defaults (opt-in via .fdc-type on a wrapper if the host page needs a reset) */
+.fdc-type {
+  font-family: var(--font-body);
+  font-weight: var(--fw-body);
+  font-size: var(--text-base);
+  line-height: var(--lh-body);
+  color: var(--text-body);
+  letter-spacing: var(--ls-body);
+  -webkit-font-smoothing: antialiased;
+}

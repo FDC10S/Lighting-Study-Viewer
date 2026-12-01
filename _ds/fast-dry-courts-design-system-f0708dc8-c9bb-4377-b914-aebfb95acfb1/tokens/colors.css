@@ -1,0 +1,77 @@
+/* Fast-Dry Courts — Color tokens
+ * Brand rule: marketing uses ONLY the two brand blues, white, and black.
+ * Extracted from FDC Brand PSDs:  Dark Blue #0E4D79   Light Blue #0096AF
+ * The extended navy/cyan ramps and cool "steel" neutrals are for on-screen product UI
+ * (borders, surfaces, disabled states). Keep printed / social marketing to the four core values.
+ */
+:root {
+  /* ---- Brand core ---- */
+  --fdc-navy: #0E4D79;   /* PRIMARY — Dark Blue */
+  --fdc-cyan: #0096AF;   /* SECONDARY — Light Blue */
+  --fdc-white: #FFFFFF;
+  --fdc-black: #0A1116;  /* near-black, faintly navy-tinted for on-brand ink */
+  --fdc-true-black: #000000;
+
+  /* ---- Navy ramp (Dark Blue) ---- */
+  --navy-950: #052033;
+  --navy-900: #072F4B;
+  --navy-800: #0A3D60;
+  --navy-700: #0E4D79;   /* base */
+  --navy-600: #135E90;
+  --navy-500: #1C74A9;
+  --navy-400: #3E90C1;
+  --navy-300: #78B3D5;
+  --navy-200: #B0D3E7;
+  --navy-100: #DCEBF4;
+  --navy-50:  #EFF6FB;
+
+  /* ---- Cyan ramp (Light Blue) ---- */
+  --cyan-900: #003C48;
+  --cyan-800: #005464;
+  --cyan-700: #007488;
+  --cyan-600: #0096AF;   /* base */
+  --cyan-500: #17A7BF;
+  --cyan-400: #3FBAD0;
+  --cyan-300: #75CFDF;
+  --cyan-200: #A9E3ED;
+  --cyan-100: #D6F2F6;
+  --cyan-50:  #ECFAFB;
+
+  /* ---- Steel neutrals (cool, navy-tinted — screen UI only) ---- */
+  --steel-900: #0C1A24;
+  --steel-800: #1E2E38;
+  --steel-700: #33454F;
+  --steel-600: #4E626D;
+  --steel-500: #6C808B;
+  --steel-400: #90A2AC;
+  --steel-300: #B6C4CC;
+  --steel-200: #D5DFE5;
+  --steel-100: #E9EFF3;
+  --steel-50:  #F4F8FA;
+
+  /* ---- Semantic aliases ---- */
+  --brand: var(--fdc-navy);
+  --brand-ink: var(--fdc-navy);
+  --brand-accent: var(--fdc-cyan);
+
+  --color-bg: var(--fdc-white);
+  --color-bg-alt: var(--steel-50);
+  --color-bg-invert: var(--fdc-navy);
+  --surface-card: var(--fdc-white);
+  --surface-sunken: var(--steel-50);
+  --surface-brand: var(--fdc-navy);
+
+  --text-strong: var(--steel-900);
+  --text-body: var(--steel-800);
+  --text-muted: var(--steel-500);
+  --text-on-brand: var(--fdc-white);
+  --text-on-brand-muted: var(--navy-200);
+  --text-link: var(--fdc-navy);
+
+  --border-subtle: var(--steel-200);
+  --border-default: var(--steel-300);
+  --border-strong: var(--navy-700);
+  --border-focus: var(--cyan-500);
+
+  --focus-ring: color-mix(in srgb, var(--cyan-500) 45%, transparent);
+}

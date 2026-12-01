@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js"};</script><script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/fast-dry-courts-design-system-f0708dc8-c9bb-4377-b914-aebfb95acfb1/styles.css">
+<script src="_ds/fast-dry-courts-design-system-f0708dc8-c9bb-4377-b914-aebfb95acfb1/_ds_bundle.js"></script>
+<style>body{margin:0;background:#000;color:#fff;font-family:var(--font-body)}a{color:#7fc79a}a:hover{color:#fff}
+/* Phones, small tablets and narrow screens (<= 900px wide): everything stacks in one column and the page scrolls normally */
+@media (max-width: 900px) {
+  .tw-root { height: auto !important; overflow: visible !important; overscroll-behavior: auto !important; }
+  .tw-header { position: static !important; }
+  .tw-hin { padding: 14px 16px 16px !important; gap: 12px !important; }
+  .tw-hlogo { height: 30px !important; margin: 0 auto; }
+  .tw-hdiv { display: none !important; }
+  .tw-htitle { flex: 1 1 100% !important; min-width: 0 !important; order: 2; text-align: center; }
+  .tw-htitle > div:first-child { font-size: 18px !important; }
+  .tw-hact { flex: 1 1 100% !important; order: 3; gap: 8px !important; }
+  .tw-hact > * { flex: 1 1 150px; justify-content: center; text-align: center; box-sizing: border-box; font-size: 14px !important; padding: 12px 10px !important; white-space: nowrap; }
+  .tw-main { flex: none !important; padding: 16px 16px 28px !important; gap: 14px !important; }
+  .tw-titlerow { gap: 12px !important; }
+  .tw-titlerow h1 { font-size: 24px !important; }
+  .tw-toolbar { display: grid !important; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px !important; width: 100%; align-items: center; }
+  .tw-toolbar > span { margin: 0 !important; font-size: 11px !important; }
+  .tw-toolbar > div > button { flex: 1 1 0; justify-content: center; padding: 9px 6px !important; white-space: nowrap; }
+  .tw-preview { flex: none !important; min-height: 0 !important; max-height: 72svh !important; aspect-ratio: 4 / 3; border-radius: 14px !important; }
+  .tw-spin { top: 10px !important; right: 10px !important; }
+  .tw-legend { left: 8px !important; bottom: 8px !important; padding: 4px 6px !important; }
+  .tw-legend img { width: 220px !important; max-width: 62vw !important; }
+  .tw-legend div { font-size: 9px !important; }
+  .tw-stats { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible !important; font-size: 12px !important; border-radius: 10px !important; }
+  .tw-stats > div { padding: .85em 1em !important; min-width: 0; }
+  .tw-stats > div > div { white-space: normal !important; }
+  .tw-stats > div > div:first-child { font-size: .92em !important; line-height: 1.25; }
+  .tw-stats > div > div:last-child { font-size: 1.85em !important; }
+  .tw-cfg { font-size: 13px !important; }
+  .tw-courtrow { flex-direction: column !important; gap: 8px !important; }
+  .tw-corners { width: auto !important; display: grid !important; grid-template-columns: 1fr 1fr; gap: 4px !important; }
+  .tw-corners > span { grid-column: 1 / -1; padding: 4px 0 2px !important; font-size: 14px !important; }
+  .tw-corners > button { flex-direction: row !important; gap: 8px !important; padding: 10px 6px !important; font-size: 13px !important; }
+  .tw-corners > button svg { width: 18px; height: 18px; flex: none; }
+  .tw-courts { grid-template-columns: minmax(0, 1fr) !important; gap: 8px !important; }
+  .tw-card { flex-direction: row !important; align-items: center; gap: 12px !important; padding: 8px !important; }
+  .tw-cthumb { flex: none; width: 112px; height: 64px !important; }
+  .tw-ctext { flex: 1 1 auto; min-width: 0; padding: 0 !important; }
+  .tw-cname { font-size: 15px !important; white-space: normal !important; line-height: 1.15; }
+  .tw-disc { font-size: 11px !important; letter-spacing: .08em !important; line-height: 1.45 !important; padding: 0 4px; }
+  /* the page grows to its full height on phones, so pop-ups open at the top (where the Download button is) */
+  .tw-dlwrap { position: absolute !important; min-height: 100%; align-items: flex-start !important; padding: 12px !important; }
+  .tw-dlgrid { grid-template-columns: minmax(0, 1fr) !important; gap: 10px !important; }
+  .tw-dlwrap input { font-size: 16px !important; }
+  .tw-toast { position: absolute !important; top: 16px; bottom: auto !important; width: max-content; max-width: calc(100% - 32px); text-align: center; }
+}
+@media (min-width: 561px) and (max-width: 900px) {
+  .tw-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tw-cthumb { width: 140px; height: 76px !important; }
+  .tw-cname { font-size: 17px !important; }
+  .tw-dlgrid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .tw-dlwrap { align-items: center !important; }
+}
+@media (max-width: 360px) {
+  .tw-stats { font-size: 11px !important; }
+  .tw-cthumb { width: 92px; height: 56px !important; }
+  .tw-toolbar > div > button svg { display: none; }
+  .tw-corners > button { font-size: 12px !important; }
+}
+</style>
+</helmet>
+<div class="tw-root" style="height:100vh;height:100dvh;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#000;color:#fff;font-family:var(--font-body)">
+  <header class="tw-header" style="flex:none;position:sticky;top:0;z-index:10;background:#000;border-bottom:1px solid #1d2329">
+    <div class="tw-hin" style="max-width:1152px;margin:0 auto;padding:16px 48px;box-sizing:border-box;display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+      <img class="tw-hlogo" src="assets/tweener-logo-white.png" alt="Tweener" style="height:36px;width:auto;display:block">
+      <div class="tw-hdiv" style="width:1px;height:36px;background:#2a3138"></div>
+      <div class="tw-htitle" style="flex:1;min-width:200px">
+        <div style="font-family:var(--font-display);font-weight:700;font-size:20px;line-height:1.1;text-transform:uppercase">Lighting Study Viewer</div>
+        <div style="font-size:13px;color:#9aa6b0;margin-top:2px">See how Tweener lights your courts.</div>
+      </div>
+      <div class="tw-hact" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+      <button type="button" title="Download rendering" onClick="{{ openDl }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid #232a30;border-radius:5px;background:#11161a;color:#fff;font:700 15px var(--font-display);cursor:pointer;text-transform:uppercase" style-hover="background:#1a2127"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg>Download Rendering</button>
+      <a href="https://www.tweenerusa.com/contact" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:11px 20px;border:0;border-radius:5px;background:#286140;color:#fff;font:700 15px var(--font-display);cursor:pointer;text-transform:uppercase;text-decoration:none" style-hover="background:#1f4d33;color:#fff">Request a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="tw-main" style="flex:1 0 0;width:100%;box-sizing:border-box;max-width:1152px;margin:0 auto;padding:12px 48px 16px;display:flex;flex-direction:column;gap:14px">
+    <div class="tw-titlerow" style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <h1 style="margin:0;font-family:var(--font-display);font-weight:800;font-size:28px;line-height:1;text-transform:uppercase">{{ court.name }}</h1>
+        <span style="font-size:14px;color:#8a96a0">{{ court.product }}</span>
+      </div>
+      <div class="tw-toolbar" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+      <span style="font-family:var(--font-fine);letter-spacing:.14em;font-size:12px;color:#7d8993;margin-right:-6px">VIEW</span>
+      <div style="display:flex;gap:4px;padding:4px;background:#11161a;border:1px solid #232a30;border-radius:10px">
+        <button onClick="{{ setRender }}" style="display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:7px;cursor:pointer;font:700 13px var(--font-body);background:{{ renderBtnBg }};color:{{ renderBtnFg }};box-shadow:{{ renderBtnRing }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>3D Rendering</button>
+        <button onClick="{{ setHeat }}" style="display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:7px;cursor:pointer;font:700 13px var(--font-body);background:{{ heatBtnBg }};color:{{ heatBtnFg }};box-shadow:{{ heatBtnRing }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"></path></svg>Heat Map</button>
+      </div>
+      <span style="font-family:var(--font-fine);letter-spacing:.14em;font-size:12px;color:#7d8993;margin-left:8px;margin-right:-6px">ANGLE</span>
+      <div style="display:flex;gap:4px;padding:4px;background:#11161a;border:1px solid #232a30;border-radius:10px">
+        <button onClick="{{ viewAerial }}" title="Angled aerial view" style="display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:7px;cursor:pointer;font:700 13px var(--font-body);background:{{ aerialBtnBg }};color:{{ aerialBtnFg }};box-shadow:{{ aerialBtnRing }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>Aerial</button>
+        <button onClick="{{ viewTop }}" title="Straight-down plan view" style="display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:7px;cursor:pointer;font:700 13px var(--font-body);background:{{ topBtnBg }};color:{{ topBtnFg }};box-shadow:{{ topBtnRing }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 12h18"></path><path d="M12 3v18"></path></svg>Top-Down</button>
+      </div>
+      </div>
+    </div>
+
+    <div class="tw-preview" style="position:relative;background:#000;border:1px solid #1d2329;border-radius:18px;overflow:hidden;width:100%;flex:1 1 0;min-height:220px;max-height:calc((min(100vw, 1152px) - 96px) * 0.5625)">
+      <div ref="{{ mountRef }}" style="position:absolute;inset:0;cursor:grab"></div>
+      <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#6b7781;font-family:var(--font-fine);letter-spacing:.14em;font-size:16px">LOADING 3D VIEW</div>
+      </sc-if>
+      <button class="tw-spin" onClick="{{ toggleSpin }}" title="Turn automatic rotation on or off" style="position:absolute;top:14px;right:14px;display:flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid {{ spinBorder }};background:rgba(0,0,0,.6);color:{{ spinFg }};font:600 11px var(--font-body);cursor:pointer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"></path><path d="M21 3v5h-5"></path></svg>{{ spinLabel }}</button>
+      <sc-if value="{{ isHeat }}" hint-placeholder-val="{{ false }}">
+        <div class="tw-legend" style="position:absolute;left:14px;bottom:14px;background:#000;border:1px solid #2a3138;border-radius:8px;padding:6px 8px;display:flex;flex-direction:column;gap:2px">
+          <img src="{{ court.legend }}" alt="Illuminance scale" style="width:300px;max-width:60vw;display:block">
+          <div style="font-family:var(--font-fine);letter-spacing:.1em;font-size:11px;color:#fff">ILLUMINANCE · FOOTCANDLES</div>
+        </div>
+      </sc-if>
+    </div>
+
+    <div ref="{{ statsRef }}" class="tw-stats" style="flex:none;display:flex;flex-wrap:nowrap;gap:1px;background:#1d2329;border:1px solid #1d2329;border-radius:12px;overflow-x:auto;overflow-y:hidden;font-size:13px">
+      <sc-for list="{{ stats }}" as="s" hint-placeholder-count="8">
+        <div style="flex:1 0 auto;background:#07090b;padding:1.08em 1.23em">
+          <div style="font-family:var(--font-fine);letter-spacing:.12em;white-space:nowrap;font-size:1em;color:#e4e9ed">{{ s.label }}</div>
+          <div style="font-family:var(--font-display);font-weight:800;white-space:nowrap;font-size:2em;line-height:1.1;margin-top:.15em">{{ s.value }} <span style="font-size:.54em;font-weight:700;color:#8a96a0">{{ s.unit }}</span></div>
+        </div>
+      </sc-for>
+    </div>
+
+    <section style="flex:none;margin-top:0;display:flex;flex-direction:column;gap:10px">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span class="tw-cfg" style="font-family:var(--font-fine);letter-spacing:.14em;font-size:15px;color:#9aa6b0">CHOOSE YOUR COURT CONFIGURATION</span>
+      </div>
+      <div class="tw-courtrow" style="display:flex;gap:10px;align-items:stretch">
+      <div class="tw-corners" style="flex:none;width:124px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;padding:4px;background:#11161a;border:1px solid #232a30;border-radius:12px">
+        <span style="font-family:'Bebas Neue','Helvetica Neue Condensed',sans-serif;letter-spacing:.1em;font-size:15px;line-height:1.1;white-space:nowrap;color:#9aa6b0;text-align:center;padding-top:4px">FENCE CORNERS</span>
+        <button onClick="{{ setSquare }}" title="Standard square fence corners" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:6px 4px;border:0;border-radius:8px;cursor:pointer;font:700 12px var(--font-body);line-height:1.15;text-align:center;color:#fff;background:{{ sqBg }};box-shadow:{{ sqRing }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4h16"></path></svg>90° Corners</button>
+        <button onClick="{{ setCali }}" title="{{ caliTitle }}" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:6px 4px;border:0;border-radius:8px;font:700 12px var(--font-body);line-height:1.15;text-align:center;color:#fff;background:{{ caliBg }};box-shadow:{{ caliRing }};opacity:{{ caliOpacity }};cursor:{{ caliCursor }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V11l7-7h9"></path></svg>California Corners</button>
+      </div>
+      <div class="tw-courts" style="flex:1 1 0;min-width:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px">
+        <sc-for list="{{ courtCards }}" as="c" hint-placeholder-count="5">
+          <button class="tw-card" onClick="{{ c.select }}" style="text-align:left;padding:10px;border-radius:12px;cursor:pointer;background:#0b0e11;border:1px solid {{ c.border }};box-shadow:{{ c.ring }};color:#fff;display:flex;flex-direction:column;gap:10px;transition:border-color .2s;min-width:0;container-type:inline-size">
+            <div class="tw-cthumb" style="height:clamp(52px,9vh,96px);border-radius:8px;background:#000 url({{ c.thumb }}) center/contain no-repeat"></div>
+            <div class="tw-ctext" style="display:flex;flex-direction:column;gap:2px;padding:0 4px 4px">
+              <span class="tw-cname" style="font-family:var(--font-display);font-weight:700;font-size:{{ c.nameSize }};text-transform:uppercase;white-space:nowrap;overflow:hidden">{{ c.name }}</span>
+              <span style="font-size:12px;color:#8a96a0">{{ c.product }}</span>
+            </div>
+          </button>
+        </sc-for>
+      </div>
+      </div>
+      <div class="tw-disc" style="font-family:var(--font-fine);letter-spacing:.1em;font-size:15px;line-height:1.3;color:#7d8993;text-align:center">ALL PREMIUM OPTIONS CAN BE UPGRADED TO PREMIUM PLUS FOR HIGHER LIGHT LEVELS (FOOT-CANDLES). ASK YOUR REP FOR DETAILS. RESULTS ARE BASED ON NLX DIALUX LIGHTING STUDIES. ACTUAL RESULTS MAY VARY WITH INSTALLATION, FIXTURE ADJUSTMENT, AND SURFACE REFLECTANCE. DO NOT USE THESE RESULTS FOR PERMIT APPLICATIONS OR APPROVALS.</div>
+    </section>
+  </main>
+  <sc-if value="{{ dlOpen }}" hint-placeholder-val="{{ false }}">
+    <div class="tw-dlwrap" onClick="{{ closeDlBackdrop }}" style="position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;overflow-y:auto">
+      <div role="dialog" aria-modal="true" aria-labelledby="dl-title" style="width:min(480px,100%);background:#0b0e11;border:1px solid #232a30;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6);color:#fff;font-family:var(--font-body);overflow:hidden">
+        <div style="padding:20px 22px 16px;border-bottom:1px solid #1d2329;display:flex;align-items:flex-start;gap:12px">
+          <div style="flex:none;width:38px;height:38px;border-radius:9px;background:#11161a;border:1px solid #232a30;display:flex;align-items:center;justify-content:center"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#7fc79a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg></div>
+          <div style="flex:1;min-width:0">
+            <div id="dl-title" style="font-family:var(--font-display);font-weight:800;font-size:20px;line-height:1.1;text-transform:uppercase">Download Rendering PDF</div>
+            <div style="font-size:13px;line-height:1.5;color:#b9c2c9;margin-top:6px">Your current selection and its renderings will download to your device as a PDF: the 3D aerial rendering, both heat map views and the lighting metrics.</div>
+          </div>
+          <button type="button" onClick="{{ closeDl }}" aria-label="Close" style="flex:none;width:30px;height:30px;border-radius:7px;border:0;background:transparent;color:#9aa6b0;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+        </div>
+        <div style="padding:14px 22px 0">
+          <div style="display:flex;flex-direction:column;gap:3px;padding:10px 12px;border-radius:9px;background:#11161a;border:1px solid #232a30">
+            <span style="font-family:var(--font-fine);letter-spacing:.12em;font-size:12px;color:#7fc79a">SELECTED CONFIGURATION</span>
+            <span style="font-family:var(--font-display);font-weight:700;font-size:16px;text-transform:uppercase">{{ court.name }}</span>
+            <span style="font-size:13px;color:#b9c2c9">{{ court.product }} · {{ cornerLabel }}</span>
+          </div>
+        </div>
+        <div style="padding:14px 22px 4px">
+          <div style="font-size:13px;line-height:1.5;color:#b9c2c9;margin-bottom:10px">Add your contact details to show them in the <b style="color:#fff">Prepared by</b> section of the PDF. All fields are optional.</div>
+          <div class="tw-dlgrid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+          <label style="display:flex;flex-direction:column;gap:5px">
+            <span style="font-family:var(--font-fine);letter-spacing:.12em;font-size:13px;color:#9aa6b0">NAME</span>
+            <input type="text" autocomplete="name" value="{{ rep.name }}" onChange="{{ rep_name }}" style="box-sizing:border-box;width:100%;padding:10px 12px;border-radius:7px;border:1px solid #ffffff;background:#07090b;color:#fff;font:500 14px var(--font-body);outline:none" style-focus="border-color:#286140;box-shadow:0 0 0 3px rgba(40,97,64,.35)">
+          </label>
+          <label style="display:flex;flex-direction:column;gap:5px">
+            <span style="font-family:var(--font-fine);letter-spacing:.12em;font-size:13px;color:#9aa6b0">TITLE</span>
+            <input type="text" autocomplete="organization-title" value="{{ rep.title }}" onChange="{{ rep_title }}" style="box-sizing:border-box;width:100%;padding:10px 12px;border-radius:7px;border:1px solid #ffffff;background:#07090b;color:#fff;font:500 14px var(--font-body);outline:none" style-focus="border-color:#286140;box-shadow:0 0 0 3px rgba(40,97,64,.35)">
+          </label>
+          <label style="display:flex;flex-direction:column;gap:5px">
+            <span style="font-family:var(--font-fine);letter-spacing:.12em;font-size:13px;color:#9aa6b0">COMPANY NAME</span>
+            <input type="text" autocomplete="organization" value="{{ rep.company }}" onChange="{{ rep_company }}" style="box-sizing:border-box;width:100%;padding:10px 12px;border-radius:7px;border:1px solid #ffffff;background:#07090b;color:#fff;font:500 14px var(--font-body);outline:none" style-focus="border-color:#286140;box-shadow:0 0 0 3px rgba(40,97,64,.35)">
+          </label>
+          <label style="display:flex;flex-direction:column;gap:5px">
+            <span style="font-family:var(--font-fine);letter-spacing:.12em;font-size:13px;color:#9aa6b0">PHONE</span>
+            <input type="tel" autocomplete="tel" value="{{ rep.phone }}" onChange="{{ rep_phone }}" style="box-sizing:border-box;width:100%;padding:10px 12px;border-radius:7px;border:1px solid #ffffff;background:#07090b;color:#fff;font:500 14px var(--font-body);outline:none" style-focus="border-color:#286140;box-shadow:0 0 0 3px rgba(40,97,64,.35)">
+          </label>
+          </div>
+          <div style="margin-top:12px">
+          <label style="display:flex;flex-direction:column;gap:5px">
+            <span style="font-family:var(--font-fine);letter-spacing:.12em;font-size:13px;color:#9aa6b0">EMAIL</span>
+            <input type="email" autocomplete="email" value="{{ rep.email }}" onChange="{{ rep_email }}" style="box-sizing:border-box;width:100%;padding:10px 12px;border-radius:7px;border:1px solid #ffffff;background:#07090b;color:#fff;font:500 14px var(--font-body);outline:none" style-focus="border-color:#286140;box-shadow:0 0 0 3px rgba(40,97,64,.35)">
+          </label>
+          </div>
+        </div>
+        <div style="padding:16px 22px 20px;display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap">
+          <button type="button" onClick="{{ closeDl }}" style="padding:10px 18px;border-radius:7px;border:1px solid #232a30;background:#11161a;color:#fff;font:700 14px var(--font-display);text-transform:uppercase;cursor:pointer">Cancel</button>
+          <button type="button" onClick="{{ submitDl }}" style="display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:7px;border:0;background:#286140;color:#fff;font:700 14px var(--font-display);text-transform:uppercase;cursor:pointer" style-hover="background:#1f4d33"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="M7 10l5 5 5-5"></path><path d="M12 15V3"></path></svg>Download PDF</button>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{ pdfMsgOn }}" hint-placeholder-val="{{ false }}">
+    <div class="tw-toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;padding:10px 16px;border-radius:9px;background:#11161a;border:1px solid #286140;color:#fff;font:600 13px var(--font-body);box-shadow:0 10px 30px rgba(0,0,0,.5)">{{ pdfMsg }}</div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;autoRotate&quot;:{&quot;editor&quot;:null,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+const COURTS = [
+  { id:'tws', name:'Single Tennis Court', product:'Single Tweener Classic', render:'assets/tws-render-v4.png', heat:'assets/tws-heat.png', legend:'assets/tws-legend.png', eav:38, emin:29, emax:42, u0:'0.76', fixtures:24, watts:'1,660' },
+  { id:'twsp', name:'Single Tennis Court', product:'Single Tweener Premium', render:'assets/twsp-render.png', heat:'assets/twsp-heat.png', legend:'assets/twsp-legend.png', eav:32, emin:29, emax:37, u0:'0.90', fixtures:20, watts:'2,240' },
+  { id:'twd', name:'Two Tennis Courts', product:'Double Tweener', render:'assets/orig/twd-render.png', heat:'assets/twd-heat.png', legend:'assets/twd-legend.png', eav:39, emin:26, emax:51, u0:'0.65', fixtures:20, watts:'4,500' },
+  { id:'twp', name:'Two Pickleball Courts', product:'Single Tweener Premium', render:'assets/twp-render-v3.png', heat:'assets/twp-heat.png', legend:'assets/twp-legend.png', eav:28, emin:24, emax:33, u0:'0.84', fixtures:10, watts:'1,120' },
+  { id:'twp4', name:'Four Pickleball Courts', product:'Single Tweener Premium', render:'assets/twp4-render.png', heat:'assets/twp4-heat.png', legend:'assets/twp4-legend.png', eav:28, emin:21, emax:32, u0:'0.75', fixtures:20, watts:'2,240' },
+];
+const CAL = {
+  tws: { W: 607, H: 986, ppf: 6.06, pad: [122, 119, 482, 843], courts: [[193, 246, 410, 721]], sport: 'tennis', mount: 9.84, bars: [12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5] },
+  twd: { W: 943, H: 826, ppf: 5.08, pad: [138, 113, 739, 714], courts: [[197, 214, 378, 613], [497, 214, 680, 613]], sport: 'tennis', mount: 10, bars: [6, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 6] },
+  twp: { W: 705, H: 1000, ppf: 6.6, pad: [148, 256, 548, 656], courts: [[193, 308, 323, 603], [373, 308, 503, 603]], sport: 'pickle', pbLines: true, mount: 10, bars: [12.5, 12.5, 6, 12.5, 12.5] },
+  twsp: { W: 591, H: 983, ppf: 6, pad: [118, 137, 472, 846], courts: [[187, 257, 403, 725]], sport: 'tennis', mount: 9.84, bars: [6, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 6] },
+  twp4: { W: 591, H: 983, ppf: 6, pad: [100, 131, 490, 851], courts: [[154, 179, 274, 443], [316, 179, 436, 443], [154, 539, 274, 803], [316, 539, 436, 803]], sport: 'pickle', pbLines: true, mount: 10, bars: [6, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 12.5, 6], sections: [[-58, -2], [2, 58]], sectionBars: [11.2, 11.2, 11.2, 11.2, 11.2] },
+};
+const AERIAL = [0, 8.5, 10.5], TOP = [0, 15, 0.01];
+
+class Component extends DCLogic {
+  state = { court: 'tws', mode: 'render', spin: this.props.autoRotate ?? true, loading: true, cam: 'aerial', corners: '90', dlOpen: false, pdfMsg: '' };
+  // sales rep details for the PDF's "Prepared by" block; remembered on this device for next time
+  rep = (() => { try { return Object.assign({ name: '', title: '', company: '', email: '', phone: '' }, JSON.parse(localStorage.getItem('tweener-rep') || '{}')); } catch (e) { return { name: '', title: '', company: '', email: '', phone: '' }; } })();
+  saveRep() { try { localStorage.setItem('tweener-rep', JSON.stringify(this.rep)); } catch (e) {} }
+  onDlKey = (e) => { if (e.key === 'Escape' && this.state.dlOpen) this.setState({ dlOpen: false }); };
+  mountRef = React.createRef();
+  statsRef = React.createRef();
+
+  // All metrics sit in one row at one shared size: start at the design size (13px labels / 26px values)
+  // and scale the whole row down just enough to fit its width. Below 9px it scrolls sideways instead.
+  fitStats() {
+    const el = this.statsRef.current; if (!el) return;
+    el.style.fontSize = '13px';
+    const need = el.scrollWidth, have = el.clientWidth;
+    if (need > have + 1) el.style.fontSize = Math.max(9, 13 * (have / need) * 0.985).toFixed(2) + 'px';
+  }
+
+  async componentDidMount() {
+    if (this.statsRef.current && window.ResizeObserver) { this.statsRo = new ResizeObserver(() => this.fitStats()); this.statsRo.observe(this.statsRef.current); }
+    this.fitStats(); document.fonts && document.fonts.ready.then(() => this.fitStats());
+    // Embedded in an iframe: on phones the page grows to its full height, so tell the parent page how tall to make the iframe
+    // (0 = use the embed's default height). The Squarespace embed snippet listens for this message.
+    this._postH = () => { if (window.parent === window) return; const root = document.querySelector('.tw-root'); const mob = window.matchMedia('(max-width: 900px)').matches; const h = mob && root ? Math.ceil(root.getBoundingClientRect().height) : 0; if (h !== this._lastH) { this._lastH = h; window.parent.postMessage({ type: 'tweener-height', height: h }, '*'); } };
+    if (window.ResizeObserver) { this.hRo = new ResizeObserver(() => this._postH()); const r = document.querySelector('.tw-root'); r && this.hRo.observe(r); }
+    window.addEventListener('resize', this._postH); this._postH();
+    const THREE = await import(new URL('vendor/three/three.module.js', document.baseURI).href);
+    const { OrbitControls } = await import(new URL('vendor/three/OrbitControls.js', document.baseURI).href);
+    const el = this.mountRef.current; if (!el || this._dead) return;
+    el.querySelectorAll('canvas').forEach(c => c.remove());
+    this.T = THREE;
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.setClearColor(0x000000);
+    el.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    
+    const camera = new THREE.PerspectiveCamera(40, 1, 1, 6000);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = false; controls.rotateSpeed = 0.4;
+    controls.addEventListener('start', () => { if (this.state.spin) this.setState({ spin: false }); }); controls.minDistance = 30; controls.maxDistance = 1200;
+    controls.maxPolarAngle = Math.PI * 0.47; controls.autoRotateSpeed = 1.2; controls.enablePan = false;
+    // Let the page scroll over the 3D view: plain wheel scrolls the page; Ctrl/⌘ + wheel (or trackpad pinch) zooms.
+    this._wheelGate = (e) => { if (!e.ctrlKey && !e.metaKey) e.stopPropagation(); };
+    el.addEventListener('wheel', this._wheelGate, { capture: true });
+    // Touch: a vertical swipe scrolls the page; horizontal drag rotates, two-finger pinch zooms.
+    renderer.domElement.style.touchAction = 'pan-y';
+    scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+    const dl = new THREE.DirectionalLight(0xffffff, 0.8); dl.position.set(5, 10, 6); scene.add(dl);
+    const ground = new THREE.Mesh(new THREE.CircleGeometry(3000, 64), new THREE.MeshBasicMaterial({ color: 0x000000 }));
+    ground.rotation.x = -Math.PI / 2; ground.position.y = -0.05; scene.add(ground);
+    
+    this.tex = {}; this.groups = {};
+    const mkPattern = (size, draw) => { const cv = document.createElement('canvas'); cv.width = cv.height = size; draw(cv.getContext('2d'), size); const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+    const linkTex = () => mkPattern(32, (x, s) => { x.strokeStyle = 'rgba(12,12,12,0.95)'; x.lineWidth = 3; x.beginPath(); x.moveTo(0, 0); x.lineTo(s, s); x.moveTo(s, 0); x.lineTo(0, s); x.stroke(); });
+    const lightNetTex = () => mkPattern(16, (x, s) => { x.strokeStyle = 'rgba(12,14,16,0.85)'; x.lineWidth = 1.5; x.strokeRect(0, 0, s, s); });
+    const netTex = () => mkPattern(16, (x, s) => { x.fillStyle = 'rgba(10,12,14,0.18)'; x.fillRect(0, 0, s, s); x.strokeStyle = 'rgba(10,12,14,0.95)'; x.lineWidth = 3; x.strokeRect(0, 0, s, s); });
+    const glowTex = mkPattern(64, (x, s) => { const g = x.createLinearGradient(0, 0, 0, s); g.addColorStop(0, 'rgba(255,250,230,0)'); g.addColorStop(0.5, 'rgba(255,250,230,1)'); g.addColorStop(1, 'rgba(255,250,230,0)'); x.fillStyle = g; x.fillRect(0, 0, s, s); });
+    const M = {
+      post: new THREE.MeshStandardMaterial({ color: 0x0c0c0c, metalness: 0.4, roughness: 0.6 }),
+      housing: new THREE.MeshStandardMaterial({ color: 0x2b3035, metalness: 0.5, roughness: 0.5 }),
+      lens: new THREE.MeshBasicMaterial({ color: 0xfffbe8, side: THREE.DoubleSide }),
+      glow: new THREE.MeshBasicMaterial({ map: glowTex, color: 0xfff3d0, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }),
+      tape: new THREE.MeshStandardMaterial({ color: 0xf2f2f2 }),
+      netTape: new THREE.MeshBasicMaterial({ color: 0xfafafa }), // unlit, so the net headband reads near-white from every angle
+      netPost: new THREE.MeshStandardMaterial({ color: 0x1f3d2a, metalness: 0.4, roughness: 0.5 }),
+    };
+    const box = (w, h, d, mat, x, y, z, g) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); g.add(m); return m; };
+    const cyl = (r, h, mat, x, y, z, g) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, 10), mat); m.position.set(x, y, z); g.add(m); return m; };
+    const buildCourt = (id, cali) => {
+      const C = CAL[id], g = new THREE.Group(), [p0x, p0y, p1x, p1y] = C.pad, ppf = C.ppf;
+      const pcx = (p0x + p1x) / 2, pcy = (p0y + p1y) / 2, hw = (p1x - p0x) / 2 / ppf, hd = (p1y - p0y) / 2 / ppf, FH = C.mount + 0.16;
+      const mg = Math.max(p1x - p0x, p1y - p0y) * 0.25;
+      const cr = [Math.max(0, p0x - mg), Math.max(0, p0y - mg), Math.min(C.W, p1x + mg), Math.min(C.H, p1y + mg)];
+      C.crop = cr;
+      const gw = (cr[2] - cr[0]) / ppf, gd = (cr[3] - cr[1]) / ppf;
+      const ground = new THREE.Mesh(new THREE.PlaneGeometry(gw, gd), new THREE.MeshBasicMaterial());
+      ground.rotation.x = -Math.PI / 2; ground.position.set(((cr[0] + cr[2]) / 2 - pcx) / ppf, 0, ((cr[1] + cr[3]) / 2 - pcy) / ppf); g.add(ground); g.userData.ground = ground;
+      // fence: square 90° corners, or California corners (10' x 10' cuts = ~14' angled panels)
+      const CUT = cali ? 10 : 0;
+      const fenceSeg = (xa, za, xb, zb) => {
+        const dx = xb - xa, dz = zb - za, len = Math.hypot(dx, dz); if (len < 0.01) return;
+        const rot = Math.atan2(-dz, dx), x = (xa + xb) / 2, z = (za + zb) / 2;
+        const t = linkTex(); t.repeat.set(len / 0.1667, FH / 0.1667);
+        const mesh = new THREE.Mesh(new THREE.PlaneGeometry(len, FH), new THREE.MeshBasicMaterial({ map: t, transparent: true, opacity: 0.55, depthWrite: false, side: THREE.DoubleSide }));
+        mesh.position.set(x, FH / 2, z); mesh.rotation.y = rot; g.add(mesh);
+        const rail = cyl(0.07, len, M.post, x, FH, z, g); rail.rotation.z = Math.PI / 2; rail.rotation.y = rot;
+        const n = Math.max(1, Math.round(len / 10));
+        for (let i = 0; i <= n; i++) { const f = i / n; cyl(0.11, FH, M.post, xa + dx * f, FH / 2, za + dz * f, g); }
+      };
+      const fp = CUT
+        ? [[-hw + CUT, -hd], [hw - CUT, -hd], [hw, -hd + CUT], [hw, hd - CUT], [hw - CUT, hd], [-hw + CUT, hd], [-hw, hd - CUT], [-hw, -hd + CUT]]
+        : [[-hw, -hd], [hw, -hd], [hw, hd], [-hw, hd]];
+      fp.forEach((p, i) => { const q = fp[(i + 1) % fp.length]; fenceSeg(p[0], p[1], q[0], q[1]); });
+      // Tweener light bars on the two long fence sides (12.5' fixtures, centered on the net line)
+      const total = C.bars.reduce((a, b) => a + b, 0);
+      // runs: [centerZ, length, segment lengths] — default is one centered run per side
+      const runs = C.sections ? C.sections.map(([z0, z1]) => [(z0 + z1) / 2, z1 - z0, C.sectionBars]) : [[0, total, C.bars]];
+      const LIM = hd - CUT; // straight fence available from the net line to each end
+      for (const sd of [-1, 1]) {
+        const bx = sd * (hw - 0.55);
+        const bar = (z0, z1, y) => { // one clean housing + lens + glow
+          const L = z1 - z0, zc = (z0 + z1) / 2;
+          box(0.35, 0.42, L, M.housing, bx, y, zc, g);
+          const lens = new THREE.Mesh(new THREE.PlaneGeometry(L - 0.1, 0.26), M.lens); lens.rotation.y = Math.PI / 2; lens.position.set(bx - sd * 0.18, y - 0.03, zc); g.add(lens);
+          const glow = new THREE.Mesh(new THREE.PlaneGeometry(L + 0.6, 1.4), M.glow); glow.rotation.y = Math.PI / 2; glow.position.set(bx - sd * 0.22, y - 0.03, zc); g.add(glow);
+        };
+        const brackets = (z0, z1, y) => { const L = z1 - z0, zc = (z0 + z1) / 2; for (const e of [-1, 1]) box(0.55, 0.12, 0.12, M.housing, sd * (hw - 0.27), y + 0.1, zc + e * (L / 2 - 0.6), g); };
+        for (const [rc, rl, segs] of runs) {
+          let z = rc - rl / 2; const pcs = segs.map(L => { const p = [z, z + L]; z += L; return p; });
+          // fixtures that fit on the straight fence stay in one row; any that run past it drop
+          // just below and are packed back from the end of the straight fence, overlapping their neighbour
+          const fit = pcs.filter(([a, b]) => a >= -LIM - 0.01 && b <= LIM + 0.01);
+          if (fit.length) bar(fit[0][0], fit[fit.length - 1][1], C.mount);
+          fit.forEach(([a, b]) => brackets(a, b, C.mount));
+          const lowY = C.mount - 0.44; // tucked directly under the main bar, as installed
+          // dropped fixtures at each end are packed back from the end of the straight fence and drawn as ONE
+          // continuous lower bar (separate lens/glow pieces would overlap and show bright dots at the joints)
+          let e = LIM; for (const [a, b] of pcs.filter(([, b]) => b > LIM + 0.01).reverse()) { const L = b - a; brackets(e - L, e, lowY); e -= L; }
+          if (e < LIM - 0.01) bar(e, LIM, lowY);
+          e = -LIM; for (const [a, b] of pcs.filter(([a]) => a < -LIM - 0.01)) { const L = b - a; brackets(e, e + L, lowY); e += L; }
+          if (e > -LIM + 0.01) bar(-LIM, e, lowY);
+        }
+      }
+      // nets
+      const tennis = C.sport === 'tennis', NW = tennis ? 42 : 22, NH = tennis ? 3.5 : 3;
+      for (const [a, b, c2, d2] of C.courts) {
+        const cx = ((a + c2) / 2 - pcx) / ppf, cz = ((b + d2) / 2 - pcy) / ppf;
+        const t = netTex(); t.repeat.set(NW / 0.25, NH / 0.25);
+        // the net is a thin slab (not a flat sheet) so it still reads when seen edge-on from the side
+        const ND = 0.2, nm = new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, side: THREE.DoubleSide });
+        // the broad front/back faces (seen from the baseline) use a light, see-through mesh; the slab depth keeps it visible side-on
+        // pickleball views sit farther from the net, so its mesh uses larger cells and less opacity to read as light as the tennis nets
+        const cell = 0.25, tf = lightNetTex(); tf.repeat.set(NW / cell, NH / cell);
+        const fm = new THREE.MeshBasicMaterial({ map: tf, transparent: true, opacity: tennis ? 0.75 : 0.4, depthWrite: false, side: THREE.DoubleSide });
+        const hid = new THREE.MeshBasicMaterial({ visible: false });
+        const net = new THREE.Mesh(new THREE.BoxGeometry(NW, NH - 0.3, ND), [nm, nm, nm, tennis ? nm : hid, fm, fm]); // pickleball: no dark underside, so its bottom edge stays a hairline
+        net.position.set(cx, (NH - 0.3) / 2, cz); g.add(net);
+        { const TH = tennis ? 0.2 : 0.13; box(NW, TH, ND + (tennis ? 0.04 : 0.02), M.netTape, cx, NH - TH / 2, cz, g); } // pickleball nets are viewed from farther, so a slimmer band            // white headband
+        { const BH = tennis ? 0.02 : 0.008; box(NW, BH, ND * (tennis ? 0.6 : 0.4), M.netPost, cx, BH / 2, cz, g); } // bottom cord; slimmer on pickleball                      // dark bottom cord
+        for (const e of [-1, 1]) cyl(0.16, NH + 0.15, M.netPost, cx + e * (NW / 2 + 0.1), (NH + 0.15) / 2, cz, g);
+      }
+      g.rotation.y = Math.PI / 2; g.visible = false; scene.add(g);
+      g.updateMatrixWorld(true);
+      const V = THREE.Vector3, pts = [];
+      for (const x of [-gw / 2, gw / 2]) for (const z of [-gd / 2, gd / 2]) pts.push(new V(x + ground.position.x, 0, z + ground.position.z).applyMatrix4(g.matrixWorld));
+      for (const x of [-hw, hw]) for (const z of [-hd, hd]) pts.push(new V(x, FH, z).applyMatrix4(g.matrixWorld));
+      g.userData.fit = pts; this.groups[id + (cali ? 'c' : '')] = g;
+    };
+    COURTS.forEach(c => { buildCourt(c.id, false); if (CAL[c.id].sport === 'tennis') buildCourt(c.id, true); });
+    await Promise.all(COURTS.flatMap(c => ['render', 'heat'].map(m => new Promise(res => {
+      const img = new Image(); img.onerror = res; img.onload = async () => {
+        // Classic's study render has blocky, banded grass; it borrows the Premium study's smooth lawn instead
+        const lawn = c.id === 'tws' && m === 'render' ? await new Promise(r => { const g = new Image(); g.onload = () => r(g); g.onerror = () => r(null); g.src = COURTS.find(z => z.id === 'twsp').render; }) : null;
+        const C = CAL[c.id], cr = C.crop, sx = img.width / C.W, sy = img.height / C.H;
+        let cv = document.createElement('canvas'); cv.width = Math.round(cr[2] - cr[0]); cv.height = Math.round(cr[3] - cr[1]);
+        let x = cv.getContext('2d');
+        x.drawImage(img, cr[0] * sx, cr[1] * sy, (cr[2] - cr[0]) * sx, (cr[3] - cr[1]) * sy, 0, 0, cv.width, cv.height);
+        if (lawn) { // copy the Premium lawn, foot for foot around the pad, into everything outside the Classic pad
+          const L = CAL.twsp, lc = document.createElement('canvas'); lc.width = lawn.width; lc.height = lawn.height;
+          const lx = lc.getContext('2d'); lx.drawImage(lawn, 0, 0); const ld = lx.getImageData(0, 0, lc.width, lc.height).data;
+          const ls = lawn.width / L.W, lcx = (L.pad[0] + L.pad[2]) / 2, lcy = (L.pad[1] + L.pad[3]) / 2;
+          const pcx0 = (C.pad[0] + C.pad[2]) / 2, pcy0 = (C.pad[1] + C.pad[3]) / 2, w = cv.width, h = cv.height;
+          const im = x.getImageData(0, 0, w, h), dd = im.data;
+          for (let yy = 0; yy < h; yy++) for (let xx = 0; xx < w; xx++) {
+            const ux = xx + cr[0], uy = yy + cr[1];
+            if (ux >= C.pad[0] && ux < C.pad[2] && uy >= C.pad[1] && uy < C.pad[3]) continue;
+            const fx = (ux - pcx0) / C.ppf, fy = (uy - pcy0) / C.ppf;
+            const qx = Math.min(lc.width - 1, Math.max(0, Math.round((lcx + fx * L.ppf) * ls))), qy = Math.min(lc.height - 1, Math.max(0, Math.round((lcy + fy * L.ppf) * ls)));
+            const t = (yy * w + xx) * 4, f = (qy * lc.width + qx) * 4; dd[t] = ld[f]; dd[t + 1] = ld[f + 1]; dd[t + 2] = ld[f + 2];
+          }
+          x.putImageData(im, 0, 0);
+        }
+        { // scrub thin white marker lines (fence/light-bar guides) outside the playing courts
+          const w = cv.width, h = cv.height, id = x.getImageData(0, 0, w, h), d = id.data, src = new Uint8ClampedArray(d);
+          const ppf0 = C.ppf * w / (cr[2] - cr[0]);
+          const keep = C.courts.map(([a, b, c2, d2]) => [a - cr[0] - 3, b - cr[1] - 3, c2 - cr[0] + 3, d2 - cr[1] + 3]);
+          const L = (i) => src[i] * 0.3 + src[i + 1] * 0.59 + src[i + 2] * 0.11;
+          for (let pass = 0; pass < 2; pass++) for (let yy = 4; yy < h - 4; yy++) for (let xx = 4; xx < w - 4; xx++) {
+            if (keep.some(k => xx > k[0] && xx < k[2] && yy > k[1] && yy < k[3])) continue;
+            const i = (yy * w + xx) * 4, s = pass ? 4 * w * 4 : 16, ia = i - s, ib = i + s;
+            const v = L(i), mx = Math.max(src[i], src[i + 1], src[i + 2]), mn = Math.min(src[i], src[i + 1], src[i + 2]);
+            if (v - Math.max(L(ia), L(ib)) > 18 && mx - mn < 70) for (let k = 0; k < 3; k++) d[i + k] = (src[ia + k] + src[ib + k]) / 2;
+          }
+          if (c.id === 'twp') { // grey guide lines just outside the pad's long edges
+            const pl = Math.round(C.pad[0] - cr[0]), pr = Math.round(C.pad[2] - cr[0]), B = 22;
+            for (let yy = 0; yy < h; yy++) for (let k = 1; k <= B; k++) for (const [xx, sx] of [[pl - k, pl - k - B], [pr + k, pr + k + B]]) {
+              if (xx < 0 || xx >= w || sx < 0 || sx >= w) continue;
+              const i = (yy * w + xx) * 4, j = (yy * w + sx) * 4; for (let q = 0; q < 3; q++) d[i + q] = src[j + q];
+            }
+            if (m === 'render') for (const [x0, y0, x1, y1, dy] of [[342, 357, 358, 374, -20], [336, 430, 354, 462, -40], [353, 449, 450, 463, -15]]) // axis gizmo
+              for (let yy = y0; yy < y1; yy++) for (let xx = x0; xx < x1; xx++) {
+                const i = ((yy - cr[1]) * w + (xx - cr[0])) * 4, j = ((yy + dy - cr[1]) * w + (xx - cr[0])) * 4; for (let q = 0; q < 3; q++) d[i + q] = src[j + q];
+              }
+          }
+          if (C.sport === 'tennis' && m === 'render') { // recolor to pickleball blue, keeping the study's per-pixel light levels
+            const PB = [78, 175, 240], Lm = (i) => 0.3 * src[i] + 0.59 * src[i + 1] + 0.11 * src[i + 2], R = 3, px = [];
+            for (const [a, b, c2, d2] of C.courts) for (let yy = Math.round(b - cr[1]); yy < Math.round(d2 - cr[1]); yy++) for (let xx = Math.round(a - cr[0]); xx < Math.round(c2 - cr[0]); xx++) {
+              const i = (yy * w + xx) * 4, v = Lm(i), nb = [Lm(i - R * 4), Lm(i + R * 4), Lm(i - R * w * 4), Lm(i + R * w * 4)].sort((p, q) => p - q);
+              const blue = src[i + 2] - src[i] > 25 && Math.min(src[i], src[i + 1], src[i + 2]) < 200;
+              // keep clean surface pixels; replace bright marks (old lines) and dark marks (the study's purple calc dot and
+              // measuring line near the centre) with the surface brightness a few feet away
+              const ok = blue && Math.abs(v - (nb[1] + nb[2]) / 2) < 3, R2 = 14;
+              const far = [Lm(i - R2 * 4), Lm(i + R2 * 4), Lm(i - R2 * w * 4), Lm(i + R2 * w * 4)].sort((p, q) => p - q);
+              px.push([i, ok ? v : v > (nb[1] + nb[2]) / 2 ? Math.min(v, (far[0] + far[1]) / 2) : Math.max(v, (far[2] + far[3]) / 2), ok]);
+            }
+            let sum = 0, n = 0; for (const [, v, ok] of px) if (ok) { sum += v; n++; }
+            const ref = sum / n;
+            for (const [i, v] of px) for (let q = 0; q < 3; q++) d[i + q] = Math.min(255, PB[q] * v / ref);
+          }
+          if (C.sport === 'pickle' && m === 'render') { // clean pickleball surfaces: remove the study's jagged lines, specks and pixel banding,
+            // keep its light level (median then light blur of brightness, never mixing kitchen and court), re-tint flat, crisp lines drawn later
+            const Lm = (i) => 0.3 * src[i] + 0.59 * src[i + 1] + 0.11 * src[i + 2];
+            for (const [a, b, c2, d2] of C.courts) {
+              const x0 = Math.round(a - cr[0]), y0 = Math.round(b - cr[1]), x1 = Math.round(c2 - cr[0]), y1 = Math.round(d2 - cr[1]);
+              const bw = x1 - x0, bh = y1 - y0, n = bw * bh, reg = new Uint8Array(n), Lr = new Float32Array(n);
+              for (let yy = 0; yy < bh; yy++) { const ft = (yy + 0.5) / bh * 44, k = ft > 15 && ft < 29 ? 1 : 0; for (let xx = 0; xx < bw; xx++) { reg[yy * bw + xx] = k; Lr[yy * bw + xx] = Lm(((yy + y0) * w + xx + x0) * 4); } }
+              const MR = 3, med = new Float32Array(n), buf = [];
+              for (let yy = 0; yy < bh; yy++) for (let xx = 0; xx < bw; xx++) {
+                const k = yy * bw + xx; buf.length = 0;
+                for (let dy = -MR; dy <= MR; dy++) for (let dx = -MR; dx <= MR; dx++) { const X = xx + dx, Y = yy + dy; if (X < 2 || Y < 2 || X >= bw - 2 || Y >= bh - 2) continue; const q = Y * bw + X; if (reg[q] === reg[k]) buf.push(Lr[q]); }
+                buf.sort((p, q) => p - q); med[k] = buf.length ? buf[buf.length >> 1] : Lr[k];
+              }
+              const BR = Math.max(2, Math.round(0.8 * ppf0)), sm = new Float32Array(n);
+              for (let yy = 0; yy < bh; yy++) for (let xx = 0; xx < bw; xx++) {
+                const k = yy * bw + xx; let sum = 0, cnt = 0;
+                for (let dy = -BR; dy <= BR; dy++) { const Y = yy + dy; if (Y < 0 || Y >= bh) continue; for (let dx = -BR; dx <= BR; dx++) { const X = xx + dx; if (X < 0 || X >= bw) continue; const q = Y * bw + X; if (reg[q] === reg[k]) { sum += med[q]; cnt++; } } }
+                sm[k] = sum / cnt;
+              }
+              const unit = [0, 1].map(r => { let R = 0, G = 0, B = 0, Ls = 0; for (let k = 0; k < n; k++) { if (reg[k] !== r) continue; const i = ((Math.floor(k / bw) + y0) * w + (k % bw) + x0) * 4, l = Lr[k]; if (Math.abs(l - med[k]) > med[k] * 0.08) continue; R += src[i]; G += src[i + 1]; B += src[i + 2]; Ls += l; } return [R / Ls, G / Ls, B / Ls]; });
+              for (let k = 0; k < n; k++) { const i = ((Math.floor(k / bw) + y0) * w + (k % bw) + x0) * 4, u = unit[reg[k]]; for (let q = 0; q < 3; q++) d[i + q] = Math.min(255, u[q] * sm[k]); }
+              // the study's ragged boundary line spills a few pixels onto the pad: fill that ring from the pad just beyond it
+              const RG = 4, OF = 7;
+              for (let yy = y0 - RG; yy < y1 + RG; yy++) for (let xx = x0 - RG; xx < x1 + RG; xx++) {
+                if (xx >= x0 && xx < x1 && yy >= y0 && yy < y1) continue; if (xx < 0 || yy < 0 || xx >= w || yy >= h) continue;
+                const sx2 = xx < x0 ? xx - OF : xx >= x1 ? xx + OF : xx, sy2 = yy < y0 ? yy - OF : yy >= y1 ? yy + OF : yy;
+                if (sx2 < 0 || sy2 < 0 || sx2 >= w || sy2 >= h) continue;
+                const i = (yy * w + xx) * 4, f = (sy2 * w + sx2) * 4; for (let q = 0; q < 3; q++) d[i + q] = src[f + q];
+              }
+            }
+            if (C.sport === 'pickle') { // even out the surrounding pad: drop the faint guide lines, edge halos and blocky compression
+              // marks (7x7 median of brightness), then a light blur (~1.5') — the broad light pattern across the pad is kept
+              const cur = new Uint8ClampedArray(d), X0 = Math.max(0, Math.round(C.pad[0] - cr[0])), Y0 = Math.max(0, Math.round(C.pad[1] - cr[1]));
+              const X1 = Math.min(w, Math.round(C.pad[2] - cr[0])), Y1 = Math.min(h, Math.round(C.pad[3] - cr[1])), pw = X1 - X0, ph = Y1 - Y0, pn = pw * ph;
+              const court = new Uint8Array(pn), Lp = new Float32Array(pn);
+              for (const [a, b, c2, d2] of C.courts) for (let yy = Math.round(b - cr[1]) - 1; yy < Math.round(d2 - cr[1]) + 1; yy++) for (let xx = Math.round(a - cr[0]) - 1; xx < Math.round(c2 - cr[0]) + 1; xx++) { const X = xx - X0, Y = yy - Y0; if (X >= 0 && Y >= 0 && X < pw && Y < ph) court[Y * pw + X] = 1; }
+              for (let k = 0; k < pn; k++) { const i = ((Math.floor(k / pw) + Y0) * w + (k % pw) + X0) * 4; Lp[k] = 0.3 * cur[i] + 0.59 * cur[i + 1] + 0.11 * cur[i + 2]; }
+              const md = new Float32Array(pn), bf = [];
+              for (let yy = 0; yy < ph; yy++) for (let xx = 0; xx < pw; xx++) {
+                const k = yy * pw + xx; if (court[k]) continue; bf.length = 0;
+                for (let dy = -3; dy <= 3; dy++) { const Y = yy + dy; if (Y < 0 || Y >= ph) continue; for (let dx = -3; dx <= 3; dx++) { const X = xx + dx; if (X < 0 || X >= pw) continue; const q = Y * pw + X; if (!court[q]) bf.push(Lp[q]); } }
+                bf.sort((p, q) => p - q); md[k] = bf[bf.length >> 1];
+              }
+              const BR2 = Math.round(1.5 * ppf0), S1 = new Float32Array(pn), C1 = new Float32Array(pn), S2 = new Float32Array(pn), C2 = new Float32Array(pn);
+              for (let yy = 0; yy < ph; yy++) { let s1 = 0, c1 = 0; const row = yy * pw; // horizontal box sums (masked)
+                for (let xx = -BR2; xx < pw; xx++) { const ad = xx + BR2, rm = xx - BR2 - 1;
+                  if (ad < pw && !court[row + ad]) { s1 += md[row + ad]; c1++; } if (rm >= 0 && !court[row + rm]) { s1 -= md[row + rm]; c1--; }
+                  if (xx >= 0) { S1[row + xx] = s1; C1[row + xx] = c1; } } }
+              for (let xx = 0; xx < pw; xx++) { let s2 = 0, c2 = 0; // vertical
+                for (let yy = -BR2; yy < ph; yy++) { const ad = yy + BR2, rm = yy - BR2 - 1;
+                  if (ad < ph) { s2 += S1[ad * pw + xx]; c2 += C1[ad * pw + xx]; } if (rm >= 0) { s2 -= S1[rm * pw + xx]; c2 -= C1[rm * pw + xx]; }
+                  if (yy >= 0) { S2[yy * pw + xx] = s2; C2[yy * pw + xx] = c2; } } }
+              let R = 0, G = 0, B = 0, Ls = 0; for (let k = 0; k < pn; k++) { if (court[k] || Math.abs(Lp[k] - md[k]) > 3) continue; const i = ((Math.floor(k / pw) + Y0) * w + (k % pw) + X0) * 4; R += cur[i]; G += cur[i + 1]; B += cur[i + 2]; Ls += Lp[k]; }
+              const ux = [R / Ls, G / Ls, B / Ls];
+              for (let k = 0; k < pn; k++) { if (court[k] || C2[k] <= 0) continue; const v = S2[k] / C2[k], i = ((Math.floor(k / pw) + Y0) * w + (k % pw) + X0) * 4; for (let q = 0; q < 3; q++) d[i + q] = Math.min(255, ux[q] * v); }
+            }
+          }
+          if (c.id === 'tws' && m === 'render') { // Classic: lift the dark strip along the fence so the pad reads lit to the fence, like the Premium study
+            const D = 7 * ppf0, P0 = C.pad[0] - cr[0], P1 = C.pad[1] - cr[1], P2 = C.pad[2] - cr[0], P3 = C.pad[3] - cr[1], cur = new Uint8ClampedArray(d);
+            for (let yy = Math.max(0, Math.round(P1)); yy < Math.min(h, Math.round(P3)); yy++) for (let xx = Math.max(0, Math.round(P0)); xx < Math.min(w, Math.round(P2)); xx++) {
+              const rx = Math.min(Math.max(xx, P0 + D), P2 - D), ry = Math.min(Math.max(yy, P1 + D), P3 - D), dist = Math.hypot(xx - rx, yy - ry);
+              if (dist < 0.5) continue;
+              const t = Math.min(1, dist / D), f = (Math.round(ry) * w + Math.round(rx)) * 4, i = (yy * w + xx) * 4, k2 = 1 - 0.12 * t * t;
+              for (let q = 0; q < 3; q++) d[i + q] = Math.max(cur[i + q], cur[f + q] * k2);
+            }
+            { // soften the light pools at the court ends: masked blur (~3.5' radius) of the pad surface only,
+              // leaving the court, its lines and the lawn untouched
+              const x0 = Math.max(0, Math.round(P0)), y0 = Math.max(0, Math.round(P1)), x1 = Math.min(w, Math.round(P2)), y1 = Math.min(h, Math.round(P3));
+              const bw = x1 - x0, bh = y1 - y0, n = bw * bh, R = Math.round(3.5 * ppf0);
+              const inCourt = (xx, yy) => C.courts.some(([a2, b2, c3, d3]) => xx >= a2 - cr[0] - 2 && xx <= c3 - cr[0] + 2 && yy >= b2 - cr[1] - 2 && yy <= d3 - cr[1] + 2);
+              const M = new Float32Array(n), ch = [0, 1, 2].map(() => new Float32Array(n));
+              for (let yy = 0; yy < bh; yy++) for (let xx = 0; xx < bw; xx++) {
+                const k = yy * bw + xx; if (inCourt(xx + x0, yy + y0)) continue;
+                const i = ((yy + y0) * w + xx + x0) * 4; M[k] = 1; for (let q = 0; q < 3; q++) ch[q][k] = d[i + q];
+              }
+              const blur = (A) => { const T = new Float32Array(n);
+                for (let pass = 0; pass < 3; pass++) {
+                  for (let yy = 0; yy < bh; yy++) { let acc = 0; const row = yy * bw; // horizontal
+                    for (let xx = -R; xx < bw; xx++) { if (xx + R < bw) acc += A[row + xx + R]; if (xx - R - 1 >= 0) acc -= A[row + xx - R - 1]; if (xx >= 0) T[row + xx] = acc; } }
+                  for (let xx = 0; xx < bw; xx++) { let acc = 0; // vertical
+                    for (let yy = -R; yy < bh; yy++) { if (yy + R < bh) acc += T[(yy + R) * bw + xx]; if (yy - R - 1 >= 0) acc -= T[(yy - R - 1) * bw + xx]; if (yy >= 0) A[yy * bw + xx] = acc; } }
+                } };
+              for (let q = 0; q < 3; q++) for (let k = 0; k < n; k++) ch[q][k] *= M[k];
+              blur(M); ch.forEach(blur);
+              for (let yy = 0; yy < bh; yy++) for (let xx = 0; xx < bw; xx++) {
+                const k = yy * bw + xx; if (inCourt(xx + x0, yy + y0) || M[k] <= 0) continue;
+                // full softening at the court ends (light pools); fades out toward the net so the fall-off
+                // along the long sides keeps the study's sharper gradient
+                const de = Math.min(yy, bh - 1 - yy) / ppf0, wt = Math.min(1, Math.max(0, (32 - de) / 12));
+                const i = ((yy + y0) * w + xx + x0) * 4; for (let q = 0; q < 3; q++) d[i + q] = d[i + q] * (1 - wt) + (ch[q][k] / M[k]) * wt;
+              }
+            }
+          }
+          x.putImageData(id, 0, 0);
+        }
+        if ((C.sport === 'tennis' || C.pbLines) && m === 'render') { // upscale and draw crisp vector court lines (ITF geometry, 36 x 78 ft doubles court)
+          const S = 3, up = document.createElement('canvas'); up.width = cv.width * S; up.height = cv.height * S;
+          const ux = up.getContext('2d'); ux.imageSmoothingQuality = 'high'; ux.drawImage(cv, 0, 0, up.width, up.height);
+          ux.fillStyle = '#f5f8fa';
+          if (C.pbLines) for (const [a, b, c2, d2] of C.courts) { // pickleball: 20 x 44 ft, 7 ft kitchens, 2" lines
+            const ox = (a - cr[0]) * S, oy = (b - cr[1]) * S, fx = (c2 - a) * S / 20, fy = (d2 - b) * S / 44, t = 2 / 12;
+            const r = (x0, y0, x1, y1) => ux.fillRect(ox + x0 * fx, oy + y0 * fy, (x1 - x0) * fx, (y1 - y0) * fy);
+            r(0, 0, 20, t); r(0, 44 - t, 20, 44); r(0, 0, t, 44); r(20 - t, 0, 20, 44);
+            r(0, 15 - t / 2, 20, 15 + t / 2); r(0, 29 - t / 2, 20, 29 + t / 2);
+            r(10 - t / 2, 0, 10 + t / 2, 15); r(10 - t / 2, 29, 10 + t / 2, 44);
+          }
+          if (C.sport === 'tennis') for (const [a, b, c2, d2] of C.courts) {
+            const ox = (a - cr[0]) * S, oy = (b - cr[1]) * S, fx = (c2 - a) * S / 36, fy = (d2 - b) * S / 78;
+            const r = (x0, y0, x1, y1) => ux.fillRect(ox + x0 * fx, oy + y0 * fy, (x1 - x0) * fx, (y1 - y0) * fy);
+            const t = 2 / 12, tb = 4 / 12;
+            r(-t / 2, -t / 2, 36 + t / 2, tb); r(-t / 2, 78 - tb, 36 + t / 2, 78 + t / 2);
+            r(-t / 2, -t / 2, t / 2, 78 + t / 2); r(36 - t / 2, -t / 2, 36 + t / 2, 78 + t / 2);
+            r(4.5, 0, 4.5 + t, 78); r(31.5 - t, 0, 31.5, 78);
+            r(4.5, 18 - t / 2, 31.5, 18 + t / 2); r(4.5, 60 - t / 2, 31.5, 60 + t / 2);
+            r(18 - t / 2, 18, 18 + t / 2, 60);
+            r(18 - t / 2, 0, 18 + t / 2, 4 / 12 + tb); r(18 - t / 2, 78 - 4 / 12 - tb, 18 + t / 2, 78);
+          }
+          cv = up; x = ux;
+        }
+        const EXPOSURE = { tws: 1.12, twsp: 1.05, twd: 1.08 }; // match the singles' overall render brightness to the other layouts
+        if (m === 'render' && EXPOSURE[c.id]) { // one uniform exposure gain on the court pad (light pattern unchanged), soft shoulder so highlights never clip flat
+          const g = EXPOSURE[c.id], Wc = cv.width, kk = Wc / (cr[2] - cr[0]);
+          const ax = Math.max(0, Math.round((C.pad[0] - cr[0]) * kk)), ay = Math.max(0, Math.round((C.pad[1] - cr[1]) * kk));
+          const bx = Math.min(Wc, Math.round((C.pad[2] - cr[0]) * kk)), by = Math.min(cv.height, Math.round((C.pad[3] - cr[1]) * kk));
+          const im = x.getImageData(ax, ay, bx - ax, by - ay), dd = im.data, KN = 215;
+          for (let i = 0; i < dd.length; i += 4) {
+            const L = 0.3 * dd[i] + 0.59 * dd[i + 1] + 0.11 * dd[i + 2]; if (L < 1) continue;
+            let o = L * g; if (o > KN) o = KN + (255 - KN) * (1 - Math.exp(-(o - KN) / (255 - KN)));
+            const sc = o / L; dd[i] = Math.min(255, dd[i] * sc); dd[i + 1] = Math.min(255, dd[i + 1] * sc); dd[i + 2] = Math.min(255, dd[i + 2] * sc);
+          }
+          x.putImageData(im, ax, ay);
+        }
+        const LAWN = { tws: 1.35, twsp: 1.35, twp: 1.45, twp4: 1.35 }; // lawn brightness matched across layouts (~34 avg, like Two Tennis) (even gain, so its fall-off is unchanged)
+        if (m === 'render' && LAWN[c.id]) {
+          const g = LAWN[c.id], Wc = cv.width, Hc = cv.height, kk = Wc / (cr[2] - cr[0]);
+          const ax = (C.pad[0] - cr[0]) * kk, ay = (C.pad[1] - cr[1]) * kk, bx = (C.pad[2] - cr[0]) * kk, by = (C.pad[3] - cr[1]) * kk;
+          const im = x.getImageData(0, 0, Wc, Hc), dd = im.data;
+          for (let yy = 0; yy < Hc; yy++) for (let xx = 0; xx < Wc; xx++) {
+            if (xx >= ax && xx < bx && yy >= ay && yy < by) continue;
+            const i = (yy * Wc + xx) * 4; dd[i] = Math.min(255, dd[i] * g); dd[i + 1] = Math.min(255, dd[i + 1] * g); dd[i + 2] = Math.min(255, dd[i + 2] * g);
+          }
+          x.putImageData(im, 0, 0);
+        }
+        const W = cv.width, H = cv.height, f = Math.min(W, H) * 0.06;
+        const fade = (x0, y0, x1, y1, rx, ry, rw, rh) => { const g = x.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, 'rgba(0,0,0,1)'); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(rx, ry, rw, rh); };
+        fade(0, 0, f, 0, 0, 0, f, H); fade(W, 0, W - f, 0, W - f, 0, f, H); fade(0, 0, 0, f, 0, 0, W, f); fade(0, H, 0, H - f, 0, H - f, W, f);
+        if (m === 'render') {
+          const rr = Math.min(W, H) * 0.12;
+          x.globalCompositeOperation = 'destination-in'; x.fillStyle = '#fff'; x.beginPath(); x.roundRect(0, 0, W, H, rr); x.fill();
+          x.globalCompositeOperation = 'destination-over'; x.fillStyle = '#000'; x.fillRect(0, 0, W, H);
+          x.globalCompositeOperation = 'source-over';
+        }
+        if (m === 'render' && C.sport === 'tennis') {
+          const cc = document.createElement('canvas'); cc.width = W; cc.height = H; const q = cc.getContext('2d'); q.drawImage(cv, 0, 0);
+          const k = W / (cr[2] - cr[0]), P = [(C.pad[0] - cr[0]) * k, (C.pad[1] - cr[1]) * k, (C.pad[2] - cr[0]) * k, (C.pad[3] - cr[1]) * k];
+          // California corners. In the study render the paved pad runs right up to the fence on every side and the
+          // lawn starts at the fence line. So in each cut-off corner the pad simply ends at the angled fence and the
+          // lawn continues in: each corner pixel takes the lawn from just outside the two neighbouring straight fence
+          // lines (skipping the study's marker lines ~2' outside the fence), blended by direction so there is no seam.
+          const cut = Math.round(10 * C.ppf * k), off = Math.round(3.5 * C.ppf * k), m = Math.round(1.5 * C.ppf * k); // m: also cover the pad's soft edge just outside the old corner
+          const img2 = q.getImageData(0, 0, W, H), d2 = img2.data, src2 = new Uint8ClampedArray(d2);
+          const at = (x, y) => (Math.min(H - 1, Math.max(0, y)) * W + Math.min(W - 1, Math.max(0, x))) * 4;
+          for (const [cx, cy, ix, iy] of [[P[0], P[1], 1, 1], [P[2], P[1], -1, 1], [P[2], P[3], -1, -1], [P[0], P[3], 1, -1]]) {
+            const X = Math.round(cx), Y = Math.round(cy);
+            for (let j = -m; j <= cut + m; j++) for (let i = -m; i <= cut - j; i++) {
+              const x = X + ix * i, y = Y + iy * j; if (x < 0 || y < 0 || x >= W || y >= H) continue;
+              const fa = at(X - ix * (off + Math.max(0, i)), y), fb = at(x, Y - iy * (off + Math.max(0, j))), w = (Math.max(0, i) + 0.5) / (Math.max(0, i) + Math.max(0, j) + 1);
+              const t = (y * W + x) * 4;
+              for (let qd = 0; qd < 3; qd++) d2[t + qd] = src2[fa + qd] * (1 - w) + src2[fb + qd] * w;
+              d2[t + 3] = 255;
+            }
+          }
+          q.putImageData(img2, 0, 0);
+          const tc = new THREE.CanvasTexture(cc); tc.colorSpace = THREE.SRGBColorSpace; tc.anisotropy = 8; this.tex[c.id + 'renderc'] = tc;
+        }
+        const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; this.tex[c.id + m] = t; res();
+      }; img.src = c[m];
+    }))));
+    this.slab = true;
+    if (this._dead) { renderer.domElement.remove(); renderer.dispose(); return; }
+    Object.assign(this, { renderer, scene, camera, controls });
+    const resize = () => { const w = el.clientWidth, h = el.clientHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); if (this.preset) this.setCam(this.preset); };
+    this._resize = resize; this.ro = new ResizeObserver(() => { if (!this._capturing) resize(); }); this.ro.observe(el); resize();
+    this.applyCourt(); this.setCam(AERIAL);
+    const loop = () => { this.raf = requestAnimationFrame(loop); if (this._capturing) return; controls.autoRotate = this.state.spin; const k = this.state.court + this.state.mode + this.state.corners; if (k !== this.lastKey) { this.lastKey = k; this.applyCourt(); } controls.update(); renderer.render(scene, camera); };
+    loop();
+    this.setState({ loading: false });
+  }
+  componentWillUnmount() { this._dead = true; this.hRo && this.hRo.disconnect(); window.removeEventListener('resize', this._postH); window.removeEventListener('keydown', this.onDlKey); this.statsRo && this.statsRo.disconnect(); if (this._wheelGate && this.mountRef.current) this.mountRef.current.removeEventListener('wheel', this._wheelGate, { capture: true }); cancelAnimationFrame(this.raf); this.ro && this.ro.disconnect(); if (this.renderer) { this.renderer.domElement.remove(); this.renderer.dispose(); } }
+  componentDidUpdate(_, prev) { prev = prev || {}; if (prev.court !== this.state.court) this.fitStats(); if (prev.court !== this.state.court || prev.mode !== this.state.mode || prev.corners !== this.state.corners) this.applyCourt(); }
+  applyCourt() {
+    if (!this.slab) return;
+    const { court, mode } = this.state, cal = this.state.corners === 'cali' && CAL[court].sport === 'tennis';
+    const t = this.tex[court + mode + (cal && mode === 'render' ? 'c' : '')] || this.tex[court + mode]; if (!t) return;
+    const key = court + (cal ? 'c' : '');
+    for (const k in this.groups) this.groups[k].visible = k === key;
+    const g = this.groups[key], gm = g.userData.ground.material;
+    gm.map = t; gm.needsUpdate = true;
+    this.fitPts = g.userData.fit; if (this.camera) this.setCam(this.preset || AERIAL);
+  }
+
+  // ───────────────────────── Rendering PDF (8.5 x 11, matches the "Rendering PDF" page) ─────────────────────────
+  loadScript(src) { return new Promise((res, rej) => { if (window.jspdf) return res(); const sc = document.createElement('script'); sc.src = src; sc.onload = res; sc.onerror = () => rej(new Error('Could not load the PDF library')); document.head.appendChild(sc); }); }
+  loadImg(src) { return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('Could not load ' + src)); im.src = src; }); }
+  async fileB64(url) { const r = await fetch(url); if (!r.ok) throw new Error('Could not load ' + url); const b = new Uint8Array(await r.arrayBuffer()); let s = ''; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(s); }
+  imgData(im, w, h, type = 'image/png') { const c = document.createElement('canvas'); c.width = w || im.naturalWidth; c.height = h || im.naturalHeight; const x = c.getContext('2d'); if (type === 'image/jpeg') { x.fillStyle = '#000'; x.fillRect(0, 0, c.width, c.height); } x.drawImage(im, 0, 0, c.width, c.height); return c.toDataURL(type, 0.92); }
+
+  // render the selected court off-screen at print resolution (3x the page's CSS size ≈ 288 dpi)
+  captureViews() {
+    const r = this.renderer, cam = this.camera, { court, corners } = this.state;
+    const cal = corners === 'cali' && CAL[court].sport === 'tennis', g = this.groups[court + (cal ? 'c' : '')], gm = g.userData.ground.material;
+    const keepPreset = this.preset, keepPR = r.getPixelRatio(), keepAz = this.controls.getAzimuthalAngle();
+    this._capturing = true;
+    // render at 1.5x, then crop to the lit court + a margin so the court fills its frame on the page
+    const shot = (mode, preset, W, H, fill, thr, pad) => {
+      gm.map = this.tex[court + mode + (cal && mode === 'render' ? 'c' : '')] || this.tex[court + mode]; gm.needsUpdate = true;
+      const RW = Math.round(W * 1.5), RH = Math.round(H * 1.5);
+      r.setPixelRatio(1); r.setSize(RW, RH, false); cam.aspect = RW / RH; cam.updateProjectionMatrix();
+      this.setCam(preset, fill); r.render(this.scene, cam);
+      const src = document.createElement('canvas'); src.width = RW; src.height = RH; const sx = src.getContext('2d'); sx.drawImage(r.domElement, 0, 0);
+      const d = sx.getImageData(0, 0, RW, RH).data; let x0 = RW, y0 = RH, x1 = 0, y1 = 0;
+      for (let y = 0; y < RH; y += 2) for (let x = 0; x < RW; x += 2) { const i = (y * RW + x) * 4; if (0.3 * d[i] + 0.59 * d[i + 1] + 0.11 * d[i + 2] > thr) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } }
+      if (x1 <= x0) { x0 = 0; y0 = 0; x1 = RW; y1 = RH; }
+      let cw = (x1 - x0) * (1 + pad), ch = (y1 - y0) * (1 + pad); const asp = W / H; if (cw / ch < asp) cw = ch * asp; else ch = cw / asp;
+      const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, out = document.createElement('canvas'); out.width = W; out.height = H;
+      const ox = out.getContext('2d'); ox.fillStyle = '#000'; ox.fillRect(0, 0, W, H); ox.imageSmoothingQuality = 'high';
+      ox.drawImage(src, cx - cw / 2, cy - ch / 2, cw, ch, 0, 0, W, H);
+      return out.toDataURL('image/jpeg', 0.92);
+    };
+    try {
+      return { render: shot('render', AERIAL, 2232, 1116, 0.9, 40, 0.08), heatAerial: shot('heat', AERIAL, 1098, 594, 0.86, 40, 0.18), heatTop: shot('heat', TOP, 1098, 594, 0.86, 40, 0.14) };
+    } finally {
+      r.setPixelRatio(keepPR); this._capturing = false; this._resize && this._resize();
+      this.applyCourt(); this.setCam(keepPreset || AERIAL);
+      if (keepPreset !== TOP) { this.controls.minAzimuthAngle = -Infinity; this.controls.maxAzimuthAngle = Infinity; }
+    }
+  }
+
+  async makePdf(rep) {
+    if (this._pdfBusy) return; this._pdfBusy = true; this.setState({ pdfMsg: 'Preparing your PDF…' });
+    try {
+      const { court, corners } = this.state, c = COURTS.find(x => x.id === court), C = CAL[court];
+      const cornerLabel = corners === 'cali' && C.sport === 'tennis' ? 'California Corners' : '90° Fence Corners';
+      const FONTS = '_ds/fast-dry-courts-design-system-f0708dc8-c9bb-4377-b914-aebfb95acfb1/assets/fonts/';
+      const [, fReg, fBold, fCond, fBlack, logo, bar, legend, qrIm] = await Promise.all([
+        this.loadScript(new URL('vendor/jspdf.umd.min.js', document.baseURI).href),
+        this.fileB64(FONTS + 'HelveticaNeue-Regular.ttf'), this.fileB64(FONTS + 'HelveticaNeue-Bold.ttf'),
+        this.fileB64(FONTS + 'HelveticaNeue-CondensedBold.ttf'), this.fileB64(FONTS + 'HelveticaNeue-CondensedBlack.ttf'),
+        this.loadImg('assets/tweener-logo-white.png'), this.loadImg('assets/pdf/tweener-bar.jpg'),
+        this.loadImg('assets/pdf/legend-' + court + '-light.png'), this.loadImg('assets/pdf/qr-contact.svg'),
+      ]);
+      const shots = this.captureViews();
+      const doc = new window.jspdf.jsPDF({ unit: 'pt', format: 'letter', compress: true });
+      [['HN.ttf', fReg, 'HN', 'normal'], ['HNB.ttf', fBold, 'HN', 'bold'], ['HNC.ttf', fCond, 'HNC', 'normal'], ['HNK.ttf', fBlack, 'HNK', 'normal']]
+        .forEach(([f, b, n, st]) => { doc.addFileToVFS(f, b); doc.addFont(f, n, st); });
+      const K = 0.75; // the page is laid out in CSS px (816 x 1056); PDF points = px * 0.75
+      const font = (n, st, px, color) => { doc.setFont(n, st); doc.setFontSize(px * K); doc.setTextColor(color); };
+      const tw = (t, cs = 0) => doc.getTextWidth(t) / K + cs * Math.max(0, t.length - 1);
+      const text = (t, x, y, cs = 0) => doc.text(t, x * K, y * K, cs ? { charSpace: cs * K } : undefined);
+      const rtext = (t, xr, y, cs = 0) => text(t, xr - tw(t, cs), y, cs);
+      const ctext = (t, xc, y, cs = 0) => text(t, xc - tw(t, cs) / 2, y, cs);
+      const rect = (x, y, w, h, fill) => { doc.setFillColor(fill); doc.rect(x * K, y * K, w * K, h * K, 'F'); };
+      const fit = (t, maxW, cs = 0) => { if (tw(t, cs) <= maxW) return t; while (t.length > 1 && tw(t + '…', cs) > maxW) t = t.slice(0, -1); return t + '…'; };
+      const img = (data, type, x, y, w, h, radius) => {
+        if (radius) { doc.saveGraphicsState(); doc.roundedRect(x * K, y * K, w * K, h * K, radius * K, radius * K, null); doc.clip(); doc.discardPath(); }
+        doc.addImage(data, type, x * K, y * K, w * K, h * K, undefined, 'MEDIUM');
+        if (radius) doc.restoreGraphicsState();
+      };
+      // header
+      rect(0, 0, 816, 80, '#000000'); rect(0, 80, 816, 4, '#286140'); // 12px extra black at the top for print safety
+      img(this.imgData(logo), 'PNG', 36, 30, 34 * logo.naturalWidth / logo.naturalHeight, 34);
+      img(this.imgData(bar, 0, 0, 'image/jpeg'), 'JPEG', 183, 12, 68 * bar.naturalWidth / bar.naturalHeight, 68);
+      font('HNC', 'normal', 12, '#9aa6b0'); rtext('LIGHTING STUDY', 780, 39, 1.92);
+      font('HNK', 'normal', 20, '#ffffff'); rtext('COURT LIGHTING PROPOSAL', 780, 62);
+      // title + subtitle + date
+      font('HNK', 'normal', 22, '#0c1a24'); text(c.name.toUpperCase(), 36, 114);
+      const fenceW = Math.round((C.pad[3] - C.pad[1]) / C.ppf), fenceD = Math.round((C.pad[2] - C.pad[0]) / C.ppf);
+      font('HN', 'bold', 12, '#286140'); text(c.product, 36, 133);
+      const px0 = 36 + tw(c.product);
+      font('HN', 'normal', 12, '#4e626d'); text(` · ${cornerLabel} · ${Math.max(fenceW, fenceD)} × ${Math.min(fenceW, fenceD)} ft fenced area (3D Rendering · Aerial View)`, px0, 133);
+      font('HNC', 'normal', 11, '#90a2ac'); rtext('PREPARED DATE', 780, 118, 1.54);
+      font('HN', 'normal', 10, '#6c808b'); rtext(new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }), 780, 133);
+      // images
+      img(shots.render, 'JPEG', 36, 145, 744, 372, 10);
+      img(shots.heatAerial, 'JPEG', 36, 524, 366, 198, 10);
+      img(shots.heatTop, 'JPEG', 414, 524, 366, 198, 10);
+      font('HNC', 'normal', 12, '#4e626d'); ctext('HEAT MAP · AERIAL', 219, 736, 1.68); ctext('HEAT MAP · TOP-DOWN', 597, 736, 1.68);
+      // legend line, centred as a group
+      const lw = 37 * legend.naturalWidth / legend.naturalHeight; font('HNC', 'normal', 16, '#000000');
+      const ll = 'ILLUMINANCE · FOOTCANDLES (FC)', lx = (816 - (lw + 20 + tw(ll, 1.6))) / 2;
+      img(this.imgData(legend), 'PNG', lx, 744, lw, 37); text(ll, lx + lw + 20, 768, 1.6);
+      // metrics table
+      doc.setDrawColor('#d5dfe5'); doc.setLineWidth(1 * K); doc.roundedRect(36.5 * K, 788.5 * K, 743 * K, 100 * K, 8 * K, 8 * K, 'S');
+      doc.setDrawColor('#e9eff3'); for (let i = 1; i < 4; i++) doc.line((36 + 186 * i) * K, 789 * K, (36 + 186 * i) * K, 888 * K);
+      doc.line(37 * K, 838.5 * K, 779 * K, 838.5 * K);
+      const stats = [['AVERAGE ILLUMINANCE', c.eav, 'fc'], ['MINIMUM', c.emin, 'fc'], ['MAXIMUM', c.emax, 'fc'], ['UNIFORMITY (MIN/AVG)', c.u0, ''],
+        ['LUMINAIRES', c.fixtures, ''], ['TOTAL POWER', c.watts, 'W'], ['FENCE / INSTALL HEIGHT', String(+C.mount.toFixed(2)), 'ft'],
+        [C.sport === 'pickle' || court === 'twd' ? 'PLAYING AREA (EACH COURT)' : 'PLAYING AREA', C.sport === 'pickle' ? '44 × 20' : '118.1 × 59.1', 'ft']];
+      stats.forEach(([l, v, u], i) => {
+        const x = 49 + 186 * (i % 4), y = 788 + 50 * Math.floor(i / 4);
+        font('HNC', 'normal', 10, '#6c808b'); text(fit(l, 160, 1.2), x, y + 17, 1.2);
+        font('HNK', 'normal', 20, '#0c1a24'); text(String(v), x, y + 38);
+        if (u) { const vx = x + tw(String(v)) + 4; font('HNK', 'normal', 11, '#6c808b'); text(u, vx, y + 38); }
+      });
+      // disclaimer
+      { // centred block between the metrics table (ends 888px) and the footer (930px): the largest size up to 12px whose wrapped lines fit
+        const dt = 'ALL PREMIUM OPTIONS CAN BE UPGRADED TO PREMIUM PLUS FOR HIGHER LIGHT LEVELS (FOOT-CANDLES). ASK YOUR REP FOR DETAILS. RESULTS ARE BASED ON NLX DIALUX LIGHTING STUDIES. ACTUAL RESULTS MAY VARY WITH INSTALLATION, FIXTURE ADJUSTMENT, AND SURFACE REFLECTANCE. DO NOT USE THESE RESULTS FOR PERMIT APPLICATIONS OR APPROVALS.';
+        const words = dt.split(' '), wrap = (fs) => { const cs = fs * 0.06, out = []; let cur = ''; for (const w of words) { const t = cur ? cur + ' ' + w : w; if (cur && tw(t, cs) > 744) { out.push(cur); cur = w; } else cur = t; } out.push(cur); return out; };
+        let fs = 12, ls; font('HNC', 'normal', fs, '#6c808b');
+        for (;;) { ls = wrap(fs); if (ls.length * fs * 1.22 <= 38 || fs <= 7) break; fs -= 0.25; doc.setFontSize(fs * K); }
+        const lh = fs * 1.22, y0 = 909 - ls.length * lh / 2 + fs * 0.86;
+        ls.forEach((l, k) => ctext(l, 408, y0 + lh * k, fs * 0.06));
+      }
+      // footer
+      rect(0, 930, 816, 4, '#286140'); rect(0, 934, 816, 122, '#000000'); // footer content sits 12px higher: extra black at the bottom
+      img(this.imgData(logo), 'PNG', 36, 952, 28 * logo.naturalWidth / logo.naturalHeight, 28);
+      const lines = (x, items, maxW) => { const step = items.length > 4 ? 14 : 17; items.forEach(([t, bold], i) => { font('HN', bold ? 'bold' : 'normal', 11, bold ? '#ffffff' : '#d7dde2'); const w0 = tw(t); if (w0 > maxW) doc.setFontSize(Math.max(9, 11 * maxW / w0) * K); text(fit(t, maxW), x, 962 + step * i); }); };
+      lines(158, [['Tweener Lighting Solutions', 1], ['tweenerusa.com'], ['Sold by 10-S Tennis Supply'], ['sales@10-s.com / (800) 247-3907']], 230);
+      doc.setDrawColor('#2a3138'); doc.line(408 * K, 950 * K, 408 * K, 1020 * K);
+      font('HNC', 'normal', 13, '#7fc79a'); text('PREPARED BY', 437, 962, 1.82);
+      const rx = 437 + tw('PREPARED BY', 1.82) + 16, who = [];
+      const v = (k) => String(rep[k] || '').trim();
+      if (v('name')) who.push([v('name'), 1]);
+      const tc = [v('title'), v('company')].filter(Boolean).join(', ');
+      font('HN', 'normal', 11, '#d7dde2'); const maxRep = 712 - 12 - rx;
+      // title and company share a line when they fit (down to 9.5px); otherwise each gets its own line
+      if (tc) { if (tw(tc) * 9.5 / 11 <= maxRep || !(v('title') && v('company'))) who.push([tc]); else { who.push([v('title') + ',']); who.push([v('company')]); } }
+      if (v('email')) who.push([v('email')]); if (v('phone')) who.push([v('phone')]);
+      lines(rx, who, 712 - 12 - rx);
+      img(this.imgData(qrIm, 408, 408), 'PNG', 712, 950, 68, 68);
+      const safe = (t) => t.replace(/[^\w\- ]+/g, '').replace(/\s+/g, ' ').trim();
+      doc.save(`Tweener Lighting - ${safe(c.name)} - ${safe(c.product)} - ${safe(cornerLabel)}.pdf`);
+      this.setState({ pdfMsg: 'PDF downloaded' }); setTimeout(() => this.setState({ pdfMsg: '' }), 2500);
+    } catch (e) {
+      console.error(e); this.setState({ pdfMsg: 'Sorry — the PDF could not be created. Please try again.' }); setTimeout(() => this.setState({ pdfMsg: '' }), 5000);
+    } finally { this._pdfBusy = false; }
+  }
+
+  setCam(p, fill) { if (!this.camera) return;
+    const polar = Math.atan2(Math.hypot(p[0], p[2]), p[1]);
+    this.controls.minPolarAngle = polar; this.controls.maxPolarAngle = polar;
+    this.preset = p;
+    const len = Math.hypot(...p), dir = p.map(v => v / len);
+    const cam = this.camera;
+    const corners = this.fitPts || [];
+    const VH = 1000, VW = 1000 * cam.aspect;
+    const bounds = (dist, oy) => {
+      cam.setViewOffset(VW, VH, 0, oy, VW, VH);
+      cam.position.set(dir[0] * dist, dir[1] * dist, dir[2] * dist); cam.up.set(0, 1, 0);
+      cam.lookAt(0, 0, 0); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
+      let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+      for (const c of corners) { const q = c.clone().project(cam); x0 = Math.min(x0, q.x); x1 = Math.max(x1, q.x); y0 = Math.min(y0, q.y); y1 = Math.max(y1, q.y); }
+      return { x0, x1, y0, y1 };
+    };
+    const M = fill || (this.state.court === 'twp' ? 0.84 : 0.96); let oy = 0, dist = 20;
+    for (let it = 0; it < 4; it++) {
+      let lo = 5, hi = 3000;
+      for (let i = 0; i < 40; i++) { const mid = (lo + hi) / 2, B = bounds(mid, oy); (Math.max(-B.x0, B.x1, -B.y0, B.y1) > M ? lo = mid : hi = mid); }
+      dist = hi;
+      if (polar < 0.1) break;
+      const B = bounds(dist, oy), off = (B.y0 + B.y1) / 2; oy -= off * VH / 2;
+    }
+    bounds(dist, oy);
+    this.controls.target.set(0, 0, 0); this.controls.update(); }
+
+  renderVals() {
+    const { court, mode, spin, loading } = this.state;
+    const c = COURTS.find(x => x.id === court);
+    const on = (a) => a ? ['#286140', '#ffffff'] : ['transparent', '#ffffff'];
+    const ring = (a) => a ? 'inset 0 0 0 1px #7fc79a' : 'none';
+    const [rb, rf] = on(mode === 'render'), [hb, hf] = on(mode === 'heat');
+    return {
+      court: c, loading, isHeat: mode === 'heat',
+      renderBtnBg: rb, renderBtnFg: rf, heatBtnBg: hb, heatBtnFg: hf,
+      aerialBtnBg: on(this.state.cam === 'aerial')[0], aerialBtnFg: on(this.state.cam === 'aerial')[1],
+      topBtnBg: on(this.state.cam === 'top')[0], topBtnFg: on(this.state.cam === 'top')[1],
+      // Thin light-green outline on the selected button of each toggle
+      renderBtnRing: ring(mode === 'render'), heatBtnRing: ring(mode === 'heat'),
+      aerialBtnRing: ring(this.state.cam === 'aerial'), topBtnRing: ring(this.state.cam === 'top'),
+      setRender: () => this.setState({ mode: 'render' }),
+      setHeat: () => this.setState({ mode: 'heat' }),
+      viewAerial: () => { this.setCam(AERIAL); this.setState({ cam: 'aerial' }); },
+      viewTop: () => { this.setCam(TOP); this.setState({ cam: 'top' }); },
+      toggleSpin: () => this.setState(s => ({ spin: !s.spin })),
+      spinLabel: spin ? 'Auto-Spin: On' : 'Auto-Spin: Off',
+      spinBorder: spin ? '#286140' : '#2a3138', spinFg: spin ? '#7fc79a' : '#d7dde2',
+      mountRef: this.mountRef,
+      stats: [
+        { label: 'AVERAGE ILLUMINANCE', value: c.eav, unit: 'fc' },
+        { label: 'MINIMUM', value: c.emin, unit: 'fc' },
+        { label: 'MAXIMUM', value: c.emax, unit: 'fc' },
+        { label: 'UNIFORMITY (MIN/AVG)', value: c.u0, unit: '' },
+        { label: 'LUMINAIRES', value: c.fixtures, unit: '' },
+        { label: 'TOTAL POWER', value: c.watts, unit: 'W' },
+        { label: 'FENCE / INSTALL HEIGHT', value: String(+CAL[c.id].mount.toFixed(2)), unit: 'ft' },
+        { label: CAL[c.id].sport === 'pickle' || c.id === 'twd' ? 'PLAYING AREA (EACH COURT)' : 'PLAYING AREA', value: CAL[c.id].sport === 'pickle' ? '44 × 20' : '118.1 × 59.1', unit: 'ft', wide: true },
+      ],
+      statsRef: this.statsRef,
+      // download pop-up
+      dlOpen: this.state.dlOpen, rep: this.rep, pdfMsg: this.state.pdfMsg, pdfMsgOn: !!this.state.pdfMsg,
+      cornerLabel: this.state.corners === 'cali' && CAL[court].sport === 'tennis' ? 'California Corners' : '90° Fence Corners',
+      openDl: () => { this.setState({ dlOpen: true }); window.addEventListener('keydown', this.onDlKey); },
+      closeDl: () => { this.setState({ dlOpen: false }); window.removeEventListener('keydown', this.onDlKey); },
+      closeDlBackdrop: (e) => { if (e.target === e.currentTarget) { this.setState({ dlOpen: false }); window.removeEventListener('keydown', this.onDlKey); } },
+      ...Object.fromEntries(['name', 'title', 'company', 'email', 'phone'].map(k => ['rep_' + k, (e) => { this.rep = { ...this.rep, [k]: e.target.value }; this.forceUpdate(); }])),
+      submitDl: () => { this.saveRep(); this.setState({ dlOpen: false }); window.removeEventListener('keydown', this.onDlKey); if (this.makePdf) this.makePdf({ ...this.rep }); },
+      // Fence corners: California corners apply to tennis layouts (uncommon on pickleball, so disabled there)
+      ...(() => {
+        const pickle = CAL[court].sport === 'pickle', cal = this.state.corners === 'cali' && !pickle;
+        return {
+          sqBg: on(!cal)[0], sqRing: ring(!cal), caliBg: on(cal)[0], caliRing: ring(cal),
+          caliOpacity: pickle ? 0.35 : 1, caliCursor: pickle ? 'not-allowed' : 'pointer',
+          caliTitle: pickle ? 'California corners are uncommon on pickleball courts' : "Angled corners: 10' x 10' cuts (about 14' panels)",
+          setSquare: () => this.setState({ corners: '90' }),
+          setCali: () => { if (!pickle) this.setState({ corners: 'cali' }); },
+        };
+      })(),
+      courtCards: COURTS.map(x => ({
+        ...x, thumb: mode === 'heat' ? `assets/thumb-${x.id}-heat-h.png` : `assets/thumb-${x.id}-render-h.png`,
+        border: x.id === court ? '#286140' : '#1d2329',
+        ring: x.id === court ? '0 0 0 3px rgba(40,97,64,.35)' : 'none',
+        select: () => this.setState({ court: x.id }),
+        // Title stays on one line: 17px, shrinking with the card width when the name is too long
+        nameSize: `min(17px, calc((100cqi - 8px) / ${(x.name.length * 0.56).toFixed(2)}))`,
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>

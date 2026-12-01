@@ -1,0 +1,53 @@
+/* Fast-Dry Courts — interaction states for class-based components.
+ * Inline styles can't express :hover/:active/:focus-visible, so those live here.
+ * Shipped to consumers via styles.css. */
+
+/* ---- Button ---- */
+.fdc-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+.fdc-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.fdc-btn--navy:hover:not(:disabled) {
+  background: var(--navy-800) !important;
+  border-color: var(--navy-800) !important;
+}
+.fdc-btn--cyan:hover:not(:disabled) {
+  background: var(--cyan-700) !important;
+  border-color: var(--cyan-700) !important;
+}
+.fdc-btn--outline:hover:not(:disabled) {
+  background: var(--fdc-navy) !important;
+  color: var(--fdc-white) !important;
+}
+.fdc-btn--ghost:hover:not(:disabled) {
+  background: var(--navy-50) !important;
+}
+.fdc-btn--white:hover:not(:disabled) {
+  background: var(--navy-100) !important;
+  border-color: var(--navy-100) !important;
+}
+
+/* ---- Card (interactive) ---- */
+.fdc-card--link {
+  transition: box-shadow var(--dur-base) var(--ease-standard),
+    transform var(--dur-base) var(--ease-standard),
+    border-color var(--dur-base) var(--ease-standard);
+}
+.fdc-card--link:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--navy-200);
+}
+
+/* ---- Input ---- */
+.fdc-input:focus {
+  outline: none;
+  border-color: var(--cyan-500) !important;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+.fdc-input::placeholder {
+  color: var(--steel-400);
+}

@@ -1,0 +1,36 @@
+/* Fast-Dry Courts — Webfonts
+ * Brand fonts (from FDC Brand Fonts.psd): Helvetica Neue + Bebas Neue.
+ * Helvetica Neue is self-hosted from the client-supplied file (assets/fonts/HelveticaNeue.ttc)
+ * and drives all titles, section titles, and body. Bold + UPPERCASE treatments are preserved.
+ * Bebas Neue is used verbatim for fine print / labels (loaded below).
+ */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url("../assets/fonts/HelveticaNeue-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url("../assets/fonts/HelveticaNeue-Bold.ttf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* Condensed cuts extracted from the collection — drive titles & headings. */
+@font-face {
+  font-family: "Helvetica Neue Condensed";
+  src: url("../assets/fonts/HelveticaNeue-CondensedBold.ttf");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Helvetica Neue Condensed";
+  src: url("../assets/fonts/HelveticaNeue-CondensedBlack.ttf");
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
